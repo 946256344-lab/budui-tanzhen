@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>不对劲侦探 · 第5关 302（Blender + 重绘样图）</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#1b1612;font-family:"PingFang SC","Microsoft YaHei",sans-serif;color:#3a2a1e}
+button{font:inherit;cursor:pointer}button:disabled{cursor:default;background:#c8c1b5;color:#736b60}
+#wrap{position:relative;width:100vw;height:100dvh;max-width:56.25vh;margin:auto;overflow:hidden;background:#2a211b}
+#view{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab}
+#stage{position:absolute;top:0;left:0;height:100%;transform-origin:0 0}
+#stage img{height:100%;display:block;user-select:none;-webkit-user-drag:none}
+#stage .reveal-layer{position:absolute;height:auto;opacity:0;pointer-events:none;transition:opacity 300ms}
+#stage .reveal-layer.on{opacity:1}
+.hs{position:absolute;border:0;background:transparent;border-radius:10px;padding:0;touch-action:none}
+.hs.dbg{outline:2px dashed #ff5050cc}.hs.found,.hs.gold{outline:3px solid #f2c14e;background:#f2c14e22}
+.hs.flash{animation:evidenceFlash .65s ease-out}
+@keyframes evidenceFlash{0%,45%{box-shadow:0 0 24px 10px #ffd362;background:#ffd36288}100%{box-shadow:none}}
+.hs.movable{animation:moveGlint 4s linear infinite}
+@keyframes moveGlint{0%,89.9%,100%{backdrop-filter:brightness(1)}90%,99.9%{backdrop-filter:brightness(1.15)}}
+#top{position:absolute;left:0;right:0;top:0;padding:12px 10px 25px;background:linear-gradient(#20170fec 65%,#20170f00);z-index:5;pointer-events:none;color:#fff}
+.hud{display:flex;align-items:center;gap:9px}#portrait{width:64px;height:64px;border-radius:16px;border:2px solid #dbb785;object-fit:cover;background:#eee1cc;flex:none}
+#reaction{position:relative;flex:1;min-width:0;padding:9px 10px;border-radius:13px;background:#fff7e8;color:#493328;font-size:13px;line-height:1.5;box-shadow:0 3px 12px #0004}
+#reaction:before{content:"";position:absolute;left:-7px;top:24px;border-width:7px 8px 7px 0;border-style:solid;border-color:transparent #fff7e8 transparent transparent}
+#reaction.pop{animation:bubblePop .24s ease-out}@keyframes bubblePop{from{opacity:.6;transform:translateY(5px)}to{opacity:1;transform:none}}
+#portrait.shake{animation:shake .35s ease-out}@keyframes shake{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+#slots{display:flex;gap:4px;flex:none}.slot{width:32px;height:40px;display:flex;align-items:center;justify-content:center;border:1px solid #ddbd84;border-radius:6px;background:#34271ed9;color:#e8cfa3;font-size:20px;overflow:hidden}.slot img{width:100%;height:100%;object-fit:cover}
+#guide{margin:9px 0 0 2px;font-size:12px;text-shadow:0 1px 3px #000;white-space:nowrap}
+#bottom{position:absolute;bottom:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:16px 12px max(16px,env(safe-area-inset-bottom));background:linear-gradient(#20170f00,#20170fef 35%);z-index:5;color:#fff;font-size:13px}
+#bags{display:flex;align-items:center;gap:4px}#bags span{width:17px;height:22px;border-radius:3px 3px 6px 6px;background:#c9a46a;border:1px solid #8a6a3a}#bags span.used{background:#555;border-color:#333}
+#hint{border:1px solid #f9dda0;background:#f2c14e;color:#47321d;border-radius:20px;padding:10px 12px;font-weight:bold;font-size:12px}#hint:disabled{opacity:.6}
+.modal{position:absolute;inset:0;background:#000b;display:none;align-items:center;justify-content:center;z-index:10}.modal.on{display:flex}
+#end{top:116px;bottom:72px;border-radius:16px}
+.card{width:88%;max-height:94%;background:#f6eedf;border-radius:14px;overflow:auto;display:flex;flex-direction:column;box-shadow:0 8px 30px #000a}
+.card img{width:100%;height:49vh;max-height:49vh;object-fit:contain;display:block;background:#333;flex-shrink:0}
+.card .tx{padding:12px 14px;font-size:14px;line-height:1.6}.card h3{font-size:16px;margin-bottom:4px}.card .bt{display:flex;gap:8px;padding:0 14px 14px;flex-shrink:0}.card button{flex:1;border:0;border-radius:10px;padding:12px 0;font-size:15px;font-weight:bold;min-height:44px}
+.b1{background:#a0381f;color:#fff}.b2{background:#d8ccb8;color:#3a2a1e}.b3{background:#2f6f8f;color:#fff}
+#toast{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);background:#000c;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;z-index:20;display:none;white-space:nowrap;pointer-events:none}
+.float-text{position:absolute;z-index:8;pointer-events:none;color:#fff;background:#241a12d9;padding:7px 10px;border-radius:9px;white-space:nowrap;font-size:13px;animation:floatUp 1.2s ease-out forwards}@keyframes floatUp{0%{opacity:0;transform:translate(-50%,0)}15%,70%{opacity:1}100%{opacity:0;transform:translate(-50%,-26px)}}
+#tutorial{position:absolute;left:16px;right:16px;top:127px;z-index:8;background:#fff7e8;border:2px solid #f2c14e;padding:10px 14px;border-radius:14px;font-size:15px;pointer-events:none;display:none}#tutorial.on{display:block}
+.hs.tutorial-target{outline:4px solid #ffd362;box-shadow:0 0 0 9px #ffd36233;border-radius:50%}
+#cardCoach{padding:0 16px 10px;color:#873825;font-size:13px;line-height:1.5}#cardCoach[hidden]{display:none}#cardCoach:after{content:"↓";display:block;text-align:right;padding-right:20%;font-size:27px;line-height:1}
+#hintCircle{position:absolute;pointer-events:none;border:3px dashed #f2c14e;border-radius:50%;background:#f2c14e0d;display:none}#hintLabel{position:absolute;top:131px;left:50%;transform:translateX(-50%);padding:7px 12px;border-radius:12px;background:#33251be6;color:#ffe6a0;white-space:nowrap;z-index:6;pointer-events:none;display:none;font-size:14px}
+.evidence-flight{position:absolute;z-index:9;pointer-events:none;object-fit:cover;border:2px solid #ffd362;border-radius:8px;box-shadow:0 0 18px #ffd362;transition:all .5s cubic-bezier(.2,.7,.3,1)}
+@media(max-width:390px){.hud{gap:6px}.slot{width:25px;height:34px}#slots{gap:3px}#reaction{font-size:12px;padding:7px}#top{padding-left:8px;padding-right:8px}#bottom{padding-left:8px;padding-right:8px}#hint{padding:10px 8px}#bags{gap:3px}}
+
+
+#ayouPortrait{width:64px;height:64px;border-radius:16px;border:2px solid #dbb785;object-fit:cover;flex:none}
+#ayouBubble{flex:1;min-width:0;background:#fff7e8;color:#493328;border-radius:13px;padding:9px 10px;font-size:13px;line-height:1.45;visibility:hidden;box-shadow:0 3px 12px #0004}
+#ayouBubble.visible{visibility:visible}#claim{font-size:12px;margin-top:7px;padding:7px 8px;background:#20170fcc;border:1px solid #b8956244;border-radius:7px;line-height:1.5}
+#guide{display:flex;justify-content:space-between;white-space:normal;font-size:11px;margin-top:6px;gap:4px}#timer{font-variant-numeric:tabular-nums;color:#ffe2a8;font-size:12px}
+#zhouPop{display:flex;align-items:center;gap:7px;margin-top:8px;max-width:94%;pointer-events:none}#zhouPop[hidden]{display:none}#portrait{width:46px;height:46px;border-radius:12px}#reaction{font-size:12px;padding:8px 10px;flex:initial;max-width:calc(100% - 55px)}
+#lockOverlay{position:absolute;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:#0007;color:#fff;font-size:17px;text-shadow:0 2px 5px #000;touch-action:none}#lockOverlay[hidden]{display:none}
+#end{top:170px;bottom:74px}.resultStars{font-size:38px;letter-spacing:9px;color:#a66c0b;text-align:center;margin:8px 0}.resultStats{text-align:center;margin:8px 0 16px;color:#6d4a2c}
+#tutorial{top:170px}#hintLabel{top:171px}
+@media(max-width:390px){#ayouPortrait{width:54px;height:54px}#ayouBubble{font-size:11px;padding:7px}#claim{font-size:11px;padding:6px}#guide{font-size:10px}#timer{font-size:11px}}
+#lookImageFrame{height:49vh;max-height:49vh;overflow:auto;flex:none;background:#333;touch-action:pan-x pan-y}
+#lookImageFrame #lookImg{height:100%;max-height:none;width:100%;object-fit:contain;background:#333}
+#lookImageFrame.zoomed #lookImg{height:auto;width:350%;max-width:none;object-fit:initial}
+#zoomDetail{border:0;border-radius:0;padding:6px;font-size:12px;min-height:30px;flex:none}
+#ayouFrame,#zhouFrame{display:block;overflow:hidden;flex:none;border:2px solid #dbb785;border-radius:16px;background:#eee1cc}
+#ayouFrame{width:64px;height:64px}#zhouFrame{width:46px;height:46px;border-radius:12px}
+#ayouFrame #ayouPortrait,#zhouFrame #portrait{width:100%;height:100%;border:0;border-radius:0;transform:scale(1.8);transform-origin:50% 20%;object-fit:cover}
+#zhouFrame #portrait.shake{animation:faceShake .35s ease-out}@keyframes faceShake{20%,60%{transform:scale(1.8) translateX(-3px)}40%,80%{transform:scale(1.8) translateX(3px)}}
+@media(max-width:390px){#ayouFrame{width:54px;height:54px}}
+</style></head><body>
+<div id="wrap">
+ <div id="view"><div id="stage"><img id="bg" src="repaint/room_closed.webp" alt="302 房间"></div></div>
+ <div id="top"><div class="hud"><span id="ayouFrame"><img id="ayouPortrait" src="assets/ayou_normal.webp" alt="阿柚：平常"></span><div id="ayouBubble" role="status" aria-live="polite"></div><div id="slots" aria-label="证物槽"><div class="slot">?</div><div class="slot">?</div><div class="slot">?</div></div></div><div id="claim">本关说辞　周姨：「孩子是她亲戚的，偶尔来。」</div><div id="guide">点东西细看，确定不对劲再按指认。<time id="timer">00:00</time></div><div id="zhouPop" hidden><span id="zhouFrame"><img id="portrait" src="assets/zhouyi_calm.webp" alt="周姨：淡定"></span><div id="reaction" role="status"></div></div></div>
+ <div id="bottom"><div id="bags" aria-label="证物袋"></div><button id="hint">放大镜（测试广告）</button></div>
+  <div class="modal on" id="intro"><div class="card"><div class="tx">
+    <h3>第5关 · 302</h3>
+    下个周三下午。阿柚扮成燃气检查员，周姨给开了门。<br>屋里没人。<br><br>
+    周姨：「孩子是她亲戚的，偶尔来。」<br><br>
+    <b>这关要证明：孩子就住在这。</b><br>
+    <span style="font-size:12px;color:#6b5a48">点东西细看，确定不对劲再按指认。</span>
+  </div><div class="bt"><button class="b1" onclick="closeM('intro')">开始搜</button></div></div></div>
+
+  <div class="modal" id="look"><div class="card">
+    <div id="lookImageFrame"><img id="lookImg"></div><button id="zoomDetail" class="b2" onclick="zoomDetail()">放大细节</button>
+    <div class="tx"><h3 id="lookT"></h3><div id="lookD"></div></div>
+    <div id="cardCoach" hidden>确定它不对劲，才按指认——指错了扣证物袋。</div><div class="bt" id="lookB"></div>
+  </div></div>
+
+  <div class="modal" id="end"><div class="card"><div class="tx" id="endT"></div><div class="bt" id="endB"></div></div></div>
+<div id="lockOverlay" hidden role="alert">别乱点，静下心来看。</div><div id="toast" role="status"></div><div id="tutorial" role="status"></div><div id="hintLabel">好像在这附近……</div></div><script>
+const HOT = {"size": [1920, 1080], "A": {"picturebook": [1177, 851, 269, 71], "slippers": [341, 899, 189, 106], "stool": [1233, 790, 230, 171], "minibag": [975, 668, 186, 406], "boxes": [1095, 422, 345, 463], "pillow": [1679, 621, 217, 145], "bath_door": [887, 198, 240, 625], "fridge": [150, 294, 344, 608], "height_marks": [1160, 453, 182, 91], "toothbrushes": [904, 425, 90, 72], "nametag": [1707, 665, 139, 74], "duck": [1590, 668, 37, 48], "drawings": [1174, 250, 153, 119], "storage_cabinet": [0, 491, 137, 589], "painting": [585, 403, 238, 280], "kid_table": [1225, 836, 418, 244], "kid_bed": [1270, 589, 573, 323], "boots": [1024, 789, 122, 169], "kettle": [484, 492, 84, 79]}, "B": {"picturebook": [1177, 851, 269, 71], "slippers": [341, 899, 189, 106], "stool": [1233, 790, 230, 171], "minibag": [975, 668, 186, 406], "boxes": [1881, 422, 39, 658], "pillow": [1625, 496, 266, 255], "bath_door": [1107, 199, 26, 623], "fridge": [0, 276, 494, 702], "height_marks": [1160, 453, 182, 91], "toothbrushes": [904, 425, 90, 72], "nametag": [1707, 665, 139, 74], "duck": [1590, 668, 37, 48], "drawings": [1174, 250, 153, 119], "storage_cabinet": [0, 491, 137, 589], "painting": [585, 403, 238, 280], "kid_table": [1225, 836, 418, 244], "kid_bed": [1270, 589, 573, 323], "boots": [1024, 789, 122, 169], "kettle": [484, 492, 84, 79]}, "closed": {"picturebook": [1177, 851, 269, 71], "slippers": [341, 899, 189, 106], "stool": [1233, 790, 230, 171], "minibag": [975, 668, 186, 406], "boxes": [1095, 422, 345, 463], "pillow": [1679, 621, 217, 145], "bath_door": [887, 198, 240, 625], "fridge": [150, 294, 344, 608], "height_marks": [1160, 453, 182, 91], "toothbrushes": [904, 425, 90, 72], "nametag": [1707, 665, 139, 74], "duck": [1590, 668, 37, 48], "drawings": [1174, 250, 153, 119], "storage_cabinet": [0, 491, 137, 589], "painting": [585, 403, 238, 280], "kid_table": [1225, 836, 418, 244], "kid_bed": [1270, 589, 573, 323], "boots": [1024, 789, 122, 169], "kettle": [484, 492, 84, 79]}, "open": {"picturebook": [1177, 851, 269, 71], "slippers": [341, 899, 189, 106], "stool": [1233, 790, 230, 171], "minibag": [975, 668, 186, 406], "boxes": [1881, 422, 39, 658], "pillow": [1625, 496, 266, 255], "bath_door": [1107, 199, 26, 623], "fridge": [0, 276, 494, 702], "height_marks": [1160, 453, 182, 91], "toothbrushes": [904, 425, 90, 72], "nametag": [1707, 665, 139, 74], "duck": [1590, 668, 37, 48], "drawings": [1174, 250, 153, 119], "storage_cabinet": [0, 491, 137, 589], "painting": [585, 403, 238, 280], "kid_table": [1225, 836, 418, 244], "kid_bed": [1270, 589, 573, 323], "boots": [1024, 789, 122, 169], "kettle": [484, 492, 84, 79]}, "stylized": false};
+const LAYERS = {"size": [1920, 1080], "items": {"boxes": {"x": 323, "y": 399, "w": 1597, "h": 661, "src": "repaint/layer_boxes.webp", "evidence": "height_marks"}, "pillow": {"x": 323, "y": 473, "w": 1596, "h": 553, "src": "repaint/layer_pillow.webp", "evidence": "nametag"}, "bath_door": {"x": 323, "y": 175, "w": 833, "h": 851, "src": "repaint/layer_bath_door.webp", "evidence": "toothbrushes"}, "fridge": {"x": 0, "y": 261, "w": 549, "h": 765, "src": "repaint/layer_fridge.webp", "evidence": "fridge"}}};
+// v3.3 可调参数（秒、次）
+const STAR3_SECONDS=120, STAR3_WRONG=0, STAR2_SECONDS=240, STAR2_WRONG=1;
+const TAP_WINDOW_MS=1500, TAP_LIMIT=4, LOCK_MS=3000;
+const STUCK1_MS=15000, STUCK2_MS=35000, SPEECH_MS=2500;
+const MAX_BAGS = 4;
+const ITEMS = {
+ minibag:{"t": "卡通小帆布包", "img": "repaint/zoom_minibag.webp", "type": "decoy", "d": "卡通图案的小帆布包。拉开一角：里面是摄影器材的泡棉内胆和镜头槽。"},
+ stool:{"t": "窗边的小矮凳", "img": "repaint/zoom_stool.webp", "type": "decoy", "d": "小矮凳，凳面有一圈圆形水印，边上沾着干土，大小正好对得上旁边的花盆。"},
+ slippers:{"t": "未拆封的小拖鞋", "img": "repaint/zoom_slippers.webp", "type": "decoy", "d": "一双小号拖鞋，还装在透明袋里，封口完好，袋子上印着「客用 一次性」。"},
+ picturebook:{"t": "少儿绘本", "img": "repaint/zoom_picturebook.webp", "type": "decoy", "d": "童趣封面。翻开扉页，印着「审稿样书」，审稿栏里写满了构图和配色的修改意见。"},
+ height_marks:{t:"门框边的身高线",img:"repaint/zoom_height_marks.webp",type:"evidence",d:"门框边三道铅笔主线：「3岁 2022.6」「4岁 2023.6」「5岁 2024.6」。主线之间，每个月都有一道细刻度，旁边的日期全是星期三。最上面红蜡笔写着「朵朵」。"},
+ toothbrushes:{t:"固定在墙上的牙刷架",img:"repaint/zoom_toothbrushes.webp",type:"evidence",d:"墙上用螺丝钉着一个双孔牙刷架。一支大人的蓝牙刷；一支儿童粉色小牙刷，刷毛已经用得往外翻了。"},
+ nametag:{t:"矮柜上的小木牌",img:"repaint/zoom_nametag.webp",type:"evidence",d:"矮柜格子上粘着一块木牌，红蜡笔写着「朵朵」。四角的胶带已经发黄，木牌周围的柜面晒出了一圈印子。"},
+ fridge:{t:"冰箱",img:"repaint/zoom_fridge_open.webp",type:"decoy",d:"三瓶矿泉水，一盒鸡蛋，盘子里半个西瓜，切面还新鲜。"},
+ storage_cabinet:{type:"plain",d:"一柜子杂物。"},
+ painting:{t:"画架上的画",img:"repaint/zoom_painting.webp",type:"decoy",d:"一个撑伞男人的背影。右下角有一行铅笔小字：「出版社插图·第12页」。"},
+ kid_table:{type:"plain",d:"一把蜡笔，几张白纸。"},
+ kettle:{type:"plain",d:"电水壶，还温着。"},
+ boots:{type:"plain",d:"大人的绿雨靴，沾着泥。"},
+ duck:{t:"小床上的小黄鸭",img:"repaint/zoom_duck.webp",type:"decoy",d:"一只橡胶小黄鸭，有点旧，鸭嘴掉了漆。"},
+ drawings:{t:"墙上的蜡笔画",img:"repaint/zoom_drawings.webp",type:"decoy",d:"两张蜡笔画，一张小花，一张小猫。没写名字，也没写日期。"}
+};
+const REVEALS={boxes:{evidence:"height_marks",text:"挪开纸箱"},pillow:{evidence:"nametag",text:"掀开小毯子"},bath_door:{evidence:"toothbrushes",text:"推开门"},fridge:{evidence:"fridge",text:""}};
+const WRONG={picturebook:"那是她画画用的书，跟孩子有啥关系？",slippers:"客人来备的，还没拆呢，你看清楚。",stool:"那是放花盆的，你看那水印。",minibag:"那是她装相机的包，小归小，可不是书包。",duck:"一个玩具鸭子能说明啥？亲戚家孩子来玩落下的呗。",drawings:"小孩来玩画两张画，贴墙上图个好看，咋了？",painting:"那是她画给出版社的，跟孩子有啥关系。",fridge:"冰箱里就水和鸡蛋，你看出啥了？",storage_cabinet:"一柜子杂物，翻它干啥。"};
+const RIGHT=["……那、那能说明啥？","（擦了擦汗）她就是心软，常帮人带孩子……","（不吭声了。）"];
+function win(){
+  if(ended)return;ended=true;finishing=false;hintStage=0;hintTarget=null;tutorialStep=0;$("tutorial").classList.remove("on");clearSceneText();layout();
+  if(finishedSeconds===null)finishedSeconds=elapsedSeconds();sayAyou(AYOU.win,"proud");
+  $("endT").innerHTML=`<h3>过关！</h3><div class="resultStars">${"★".repeat(starCount(finishedSeconds,wrongCount))}</div><div class="resultStats">用时 ${formatTime(finishedSeconds)} · 错指 ${wrongCount} 次</div>身高线、两支牙刷、矮柜上的「朵朵」木牌——<br>孩子不是「偶尔来」，她就住在这。<br><br>
+  <span style="color:#6b5a48">周姨转身去接电话。阿柚举起手机，咔嚓几张：整间屋，还有冰箱里面。</span><br><br>
+  阿柚：「拍下来了。晚上再来一趟，看看有什么不一样。」<br><br><b>下一关：302 · 当天傍晚（前后对比）</b>`;
+  $("endB").innerHTML=""; $("endB").append(btn("再玩一次","b1",()=>location.reload())); $("end").classList.add("on");
+}
+function fail(){
+ if(ended||bags>0)return;$("endT").innerHTML=`<h3>证物袋用完了</h3>周姨起了疑心：「检查完了吧？」`;
+ $("endB").innerHTML="";$("endB").append(btn("看广告 +2 袋（测试）","b3",()=>{bags=2;renderBags();closeM("end");}),btn("重来","b2",()=>location.reload()));$("end").classList.add("on");
+}
+const $=s=>document.getElementById(s);
+const TUTORIAL_KEY='detective-302-v32-tutorial';
+const A=(location.hash.match(/auto=(\w+)/)||[])[1];
+let bags=MAX_BAGS,found=new Set(),revealed=new Set(),opened=new Set(),ended=false,finishing=false;
+let tutorialStep=0,currentCard=null,hintTarget=null,hintStage=0,adBusy=false;
+const thumbs={},flying=new Set();
+const view=$('view'),stage=$('stage'),bg=$('bg');
+let ox=-200,IW=HOT.size[0],IH=HOT.size[1],drag=null,sceneClickId=null,sceneClickAt=0;
+for(const [k,l] of Object.entries(LAYERS.items)){const im=document.createElement('img');im.className='reveal-layer';im.id='layer-'+k;im.src=l.src;im.alt='';stage.appendChild(im);}
+
+const AYOU={open:"『偶尔来』？嘴会编，日子的痕迹不会。",stuck1:"想想小孩每天洗漱、睡觉必用的地方。",stuck2:"连住几年，家里总有记录长高的痕迹。",wrong:["啧，这件锤不死『长住』。","别白费袋子，挑『串门绝不会留』的指。"],right:["抓到一个！谁家亲戚串门留这个？","两件了，周姨眼神飘了，再补一锤！","三证齐全，『偶尔来』彻底圆不住了！"],win:"搞定！趁她转身，把屋里和冰箱拍下来。"};
+let startedAt=null,finishedSeconds=null,wrongCount=0,lastProgress=0,stuckStage=0,lockUntil=0,emptyTaps=[],speechUntil=0,pendingSpeech=null,dialogueToken=0;
+function elapsedSeconds(){return finishedSeconds??(startedAt===null?0:(performance.now()-startedAt)/1000);}
+function formatTime(s){s=Math.floor(s);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+function starCount(s,n){return s<=STAR3_SECONDS&&n<=STAR3_WRONG?3:s<=STAR2_SECONDS&&n<=STAR2_WRONG?2:1;}
+function progress(){lastProgress=performance.now();stuckStage=0;emptyTaps=[];}
+function setAyou(face){$('ayouPortrait').src='assets/ayou_'+face+'.webp';$('ayouPortrait').alt='阿柚：'+({normal:'平常',proud:'得意',frown:'皱眉',surprised:'惊讶'}[face]);}
+function quiet(){dialogueToken++;$('ayouBubble').classList.remove('visible');$('zhouPop').hidden=true;speechUntil=0;}
+function sayAyou(text,face='normal'){if(currentCard){pendingSpeech={text,face};return;}quiet();pendingSpeech=null;setAyou(face);$('ayouBubble').textContent=text;$('ayouBubble').classList.add('visible');speechUntil=performance.now()+SPEECH_MS;}
+function startGame(){if(startedAt!==null)return;startedAt=performance.now();progress();sayAyou(AYOU.open);react('孩子是她亲戚的，偶尔来。');}
+function afterAccusation(correct){const n=found.size,token=dialogueToken;pendingSpeech=null;setTimeout(()=>{if(token!==dialogueToken)return;const face=correct?(n===3?'surprised':'proud'):'frown';sayAyou(correct?AYOU.right[n-1]:AYOU.wrong[(wrongCount-1)%2],face);if(correct&&n===3){const t=dialogueToken;setTimeout(()=>{if(t===dialogueToken)setAyou('proud');},1250);}},SPEECH_MS);}
+function registerEmptyTap(){const now=performance.now();emptyTaps=emptyTaps.filter(t=>now-t<=TAP_WINDOW_MS);emptyTaps.push(now);if(emptyTaps.length>=TAP_LIMIT){lockUntil=now+LOCK_MS;emptyTaps=[];cancelGesture();$('lockOverlay').hidden=false;}}
+document.addEventListener('click',e=>{const now=performance.now(),sceneClick=sceneClickId!==null&&now-sceneClickAt<700&&(e.pointerId===sceneClickId||(e.pointerId===undefined&&now-sceneClickAt<100));if(sceneClick)sceneClickId=null;if(now<lockUntil||sceneClick){e.preventDefault();e.stopImmediatePropagation();}},true);
+setInterval(()=>{const now=performance.now();$('timer').textContent=formatTime(elapsedSeconds());if(lockUntil&&now>=lockUntil){lockUntil=0;$('lockOverlay').hidden=true;}
+ if(currentCard)return;
+ if(speechUntil&&now>=speechUntil){$('ayouBubble').classList.remove('visible');$('zhouPop').hidden=true;speechUntil=0;}
+ if(pendingSpeech&&!speechUntil){const q=pendingSpeech;pendingSpeech=null;sayAyou(q.text,q.face);}
+ if(startedAt===null||ended||finishing||bags<=0||adBusy||$('intro').classList.contains('on')||$('end').classList.contains('on')||speechUntil)return;
+ const idle=now-lastProgress;if(stuckStage===0&&idle>=STUCK1_MS){stuckStage=1;sayAyou(AYOU.stuck1);}else if(stuckStage===1&&idle>=STUCK2_MS){stuckStage=2;sayAyou(AYOU.stuck2);}
+},100);
+
+function renderBags(){$('bags').innerHTML='证物袋 '+Array.from({length:MAX_BAGS},(_,i)=>`<span class="${i>=bags?'used':''}"></span>`).join('');}
+function renderSlots(){for(let i=0;i<3;i++){const slot=$('slots').children[i],k=[...found][i];slot.replaceChildren();if(k&&!flying.has(k)){const im=new Image();im.src=thumbs[k];im.alt=ITEMS[k].t;slot.append(im);}else slot.textContent='?';slot.setAttribute('aria-label',k?ITEMS[k].t:'空证物槽');}}
+function updatePortrait(){$('portrait').src='assets/zhouyi_'+(found.size===3?'silent':found.size===2?'sweat':'calm')+'.webp';$('portrait').alt='周姨：'+(found.size===3?'不吭声':found.size===2?'擦汗':'淡定');}
+function toast(s,ms=1400){const t=$('toast');t.textContent=s;t.style.display='block';clearTimeout(t._t);t._t=setTimeout(()=>t.style.display='none',ms);}
+function closeM(id){$(id).classList.remove('on');if(id==='intro'){startGame();if(!A)startTutorial();}if(id==='look'){currentCard=null;if(tutorialStep===2){tutorialStep=0;$('cardCoach').hidden=true;}}}
+function startTutorial(force=false){if(!force){try{if(localStorage.getItem(TUTORIAL_KEY))return;}catch{}}tutorialStep=1;$('tutorial').textContent='点开看看。';$('tutorial').classList.add('on');layout();focusKey('painting');}
+function react(s){$('zhouPop').hidden=false;updatePortrait();const r=$('reaction');r.classList.remove('pop');r.textContent=s;void r.offsetWidth;r.classList.add('pop');speechUntil=performance.now()+SPEECH_MS;}
+function floating(s,x,y){const r=$('wrap').getBoundingClientRect(),d=document.createElement('div');d.className='float-text';d.textContent=s;d.style.left=Math.max(105,Math.min(r.width-105,x-r.left))+'px';d.style.top=Math.max(140,Math.min(r.height-110,y-r.top))+'px';$('wrap').appendChild(d);setTimeout(()=>d.remove(),1200);}
+function clearSceneText(){document.querySelectorAll('.float-text').forEach(e=>e.remove());clearTimeout($('toast')._t);$('toast').style.display='none';}
+function activeBoxes(){const b={...HOT.A};for(const [k,r] of Object.entries(REVEALS)){delete b[r.evidence];delete b[k];if(revealed.has(k))b[r.evidence]=HOT.B[r.evidence];else b[k]=HOT.A[k];}return b;}
+function layout(){const s=view.clientHeight/IH;stage.style.width=s*IW+'px';
+ for(const [k,l] of Object.entries(LAYERS.items)){const im=$('layer-'+k);for(const [p,v] of Object.entries({left:l.x*s,top:l.y*s,width:l.w*s,height:l.h*s}))im.style[p]=v+'px';im.classList.toggle('on',revealed.has(k));}
+ stage.querySelectorAll('.hs').forEach(e=>e.remove());
+ const entries=Object.entries(activeBoxes()).filter(([k])=>ITEMS[k]||REVEALS[k]).sort((a,b)=>b[1][2]*b[1][3]-a[1][2]*a[1][3]);
+ for(const [k,b] of entries){let[x,y,w,h]=b.map(v=>v*s);const target=REVEALS[k]?.evidence||k,M=ITEMS[target]?.type==='evidence'?60:44;if(w<M){x-=(M-w)/2;w=M;}if(h<M){y-=(M-h)/2;h=M;}
+ const d=document.createElement('button');d.className='hs'+(found.has(k)?' found':'')+(hintTarget===k&&hintStage===2?' gold':'')+(['boxes','pillow','bath_door'].includes(k)&&!ended?' movable':'')+(tutorialStep===1&&k==='painting'?' tutorial-target':'')+(location.hash.includes('dbg')?' dbg':'');d.dataset.k=k;
+ d.setAttribute('aria-label',REVEALS[k]&&!revealed.has(k)?REVEALS[k].text||'打开冰箱':ITEMS[k]?.t||ITEMS[k]?.d||k);for(const [p,v] of Object.entries({left:x,top:y,width:w,height:h}))d.style[p]=v+'px';d.onclick=e=>{if(e.detail===0)activate(k,innerWidth/2,innerHeight/2);};stage.appendChild(d);}
+ let circle=$('hintCircle');if(!circle){circle=document.createElement('div');circle.id='hintCircle';stage.appendChild(circle);}circle.style.display=hintStage===1&&!ended?'block':'none';$('hintLabel').style.display=hintStage===1&&!ended?'block':'none';
+ if(hintStage===1&&hintTarget){const r=Object.keys(REVEALS).find(k=>REVEALS[k].evidence===hintTarget),b=activeBoxes()[revealed.has(r)?hintTarget:r];if(b){const[x,y,w,h]=b;Object.assign(circle.style,{left:(x-w*.3)*s+'px',top:(y-h*.3)*s+'px',width:w*1.6*s+'px',height:h*1.6*s+'px'});}}
+ clampPan();}
+function clampPan(){ox=Math.max(Math.min(0,view.clientWidth-stage.clientWidth),Math.min(0,ox));stage.style.transform=`translateX(${ox}px)`;}
+function focusKey(k){const b=activeBoxes()[k]||HOT.B[k];if(b){ox=view.clientWidth/2-(b[0]+b[2]/2)*view.clientHeight/IH;clampPan();}}
+function cancelGesture(){drag=null;}
+view.addEventListener('pointerdown',e=>{if(!e.isPrimary||e.button!==0){cancelGesture();return;}if(performance.now()<lockUntil||ended||finishing||bags<=0)return;drag={id:e.pointerId,x:e.clientX,y:e.clientY,o:ox,key:e.target.closest('.hs')?.dataset.k,moved:false};view.setPointerCapture(e.pointerId);});
+view.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const dx=e.clientX-drag.x;if(Math.hypot(dx,e.clientY-drag.y)>10)drag.moved=true;if(drag.moved){ox=drag.o+dx;clampPan();}});
+view.addEventListener('pointerup',e=>{if(!drag||e.pointerId!==drag.id)return;const g=drag;cancelGesture();if(Math.hypot(e.clientX-g.x,e.clientY-g.y)>10)g.moved=true;if(!g.moved){sceneClickId=e.pointerId;sceneClickAt=performance.now();activate(g.key,e.clientX,e.clientY);}});
+view.addEventListener('pointercancel',cancelGesture);view.addEventListener('lostpointercapture',cancelGesture);window.addEventListener('blur',cancelGesture);view.addEventListener('contextmenu',e=>e.preventDefault());
+function reveal(k){if(!revealed.has(k))progress();clearSceneText();revealed.add(k);layout();}
+function activate(k,x,y){if(performance.now()<lockUntil)return;if(ended||finishing||bags<=0||$('look').classList.contains('on')||$('intro').classList.contains('on'))return;if(REVEALS[k]&&!revealed.has(k)){reveal(k);return;}if(!ITEMS[k]){registerEmptyTap();return;}if(ITEMS[k].type==='plain'){registerEmptyTap();if(performance.now()>=lockUntil)floating(ITEMS[k].d,x,y);return;}look(k);}
+function look(k){const it=ITEMS[k];if(!it||it.type==='plain'||ended||finishing||bags<=0)return;if(Object.entries(REVEALS).some(([r,v])=>v.evidence===k&&!revealed.has(r)))return;emptyTaps=[];
+ quiet();pendingSpeech=null;currentCard=k;$("lookImageFrame").classList.remove("zoomed");$("zoomDetail").textContent="放大细节";$('lookT').textContent=it.t;$('lookImg').src=it.img;$('lookImg').alt=it.t;$('lookD').textContent=it.d;const B=$('lookB');B.replaceChildren(btn('放下','b2',()=>closeM('look')));const b=btn(found.has(k)?'已取证':`指认·剩${bags}袋`,'b1',()=>accuse(k));b.id='accuse';b.disabled=found.has(k);B.append(b);$('look').classList.add('on');
+ $('cardCoach').hidden=true;if(k==='painting'&&tutorialStep===1){tutorialStep=2;$('tutorial').classList.remove('on');$('cardCoach').hidden=false;try{localStorage.setItem(TUTORIAL_KEY,'seen');}catch{}layout();}}
+function zoomDetail(){const f=$("lookImageFrame"),on=f.classList.toggle("zoomed");$("zoomDetail").textContent=on?"恢复全图":"放大细节";if(on)requestAnimationFrame(()=>{f.scrollLeft=(f.scrollWidth-f.clientWidth)*(currentCard==="height_marks"?.2:.48);f.scrollTop=(f.scrollHeight-f.clientHeight)*.53;});}
+function btn(t,c,f){const b=document.createElement('button');b.className=c;b.textContent=t;b.onclick=f;return b;}
+function thumbnail(k){if(thumbs[k])return thumbs[k];const group=Object.keys(REVEALS).find(r=>REVEALS[r].evidence===k),l=LAYERS.items[group],im=$('layer-'+group),[x,y,w,h]=HOT.B[k],c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(im,x-l.x,y-l.y,w,h,0,0,w,h);return thumbs[k]=c.toDataURL('image/png');}
+function flyEvidence(k){const el=stage.querySelector(`[data-k="${k}"]`),r=el.getBoundingClientRect(),wr=$('wrap').getBoundingClientRect(),dest=$('slots').children[found.size-1].getBoundingClientRect(),im=new Image();im.src=thumbnail(k);im.className='evidence-flight';im.alt='';Object.assign(im.style,{left:r.x-wr.x+'px',top:r.y-wr.y+'px',width:r.width+'px',height:r.height+'px'});$('wrap').append(im);flying.add(k);renderSlots();void im.offsetWidth;requestAnimationFrame(()=>Object.assign(im.style,{left:dest.x-wr.x+'px',top:dest.y-wr.y+'px',width:dest.width+'px',height:dest.height+'px'}));setTimeout(()=>{im.remove();flying.delete(k);renderSlots();},520);}
+function accuse(k){if(performance.now()<lockUntil)return;if(currentCard!==k||!$('look').classList.contains('on')||ended||finishing||bags<=0||found.has(k))return;closeM('look');clearSceneText();
+ if(ITEMS[k].type==='evidence'){progress();found.add(k);if(hintTarget===k){hintTarget=null;hintStage=0;}layout();focusKey(k);stage.querySelector(`[data-k="${k}"]`)?.classList.add('flash');flyEvidence(k);updatePortrait();react(RIGHT[found.size-1]);afterAccusation(true);if(found.size===3){finishing=true;$('hint').disabled=true;finishedSeconds=elapsedSeconds();setTimeout(win,SPEECH_MS*2);}}
+ else{wrongCount++;bags--;renderBags();react(WRONG[k]);afterAccusation(false);const p=$('portrait');p.classList.remove('shake');void p.offsetWidth;p.classList.add('shake');toast('证物袋 -1',1200);if(bags<=0)setTimeout(fail,2300);}}
+function requestHint(){if(performance.now()<lockUntil)return;if(adBusy||ended||finishing||bags<=0||$('intro').classList.contains('on')||$('look').classList.contains('on'))return;adBusy=true;$('hint').disabled=true;toast('（测试广告播放中…）',900);setTimeout(()=>{adBusy=false;if(ended||finishing||bags<=0){$('hint').disabled=ended||finishing;return;}
+ if(!hintTarget||found.has(hintTarget)){hintTarget=Object.keys(ITEMS).find(k=>ITEMS[k].type==='evidence'&&!found.has(k));hintStage=0;}if(!hintTarget){$('hint').disabled=true;return;}
+ const r=Object.keys(REVEALS).find(k=>REVEALS[k].evidence===hintTarget);if(hintStage===0){hintStage=1;layout();focusKey(revealed.has(r)?hintTarget:r);}else{hintStage=2;reveal(r);focusKey(hintTarget);}clearSceneText();$('hint').disabled=false;},900);}
+$('hint').onclick=requestHint;
+window.addEventListener('resize',layout);bg.onload=layout;renderBags();renderSlots();layout();
+window.autoReady=false;
+async function auto(){if(A&&A!=='intro')closeM('intro');await Promise.all([...document.images].map(im=>im.decode().catch(()=>{})));layout();
+ if(A==='scene')focusKey('boxes');
+ if(['revealed','right2','slots2','win','win3'].includes(A))Object.keys(REVEALS).forEach(reveal);
+ if(A==='revealed')focusKey('nametag');
+ if(['marks','card'].includes(A)){reveal('boxes');look('height_marks');}
+ if(['fridge','fridgeopen'].includes(A)){reveal('fridge');look('fridge');}
+ if(A==='painting')look('painting');
+ if(A==='wrong'){focusKey('duck');look('duck');accuse('duck');}
+ if(['right2','slots2'].includes(A)){for(const k of ['height_marks','nametag']){look(k);accuse(k);}await new Promise(r=>setTimeout(r,550));}
+ if(['win','win3'].includes(A)){for(const k of ['height_marks','toothbrushes','nametag']){found.add(k);thumbnail(k);}renderSlots();updatePortrait();react(RIGHT[2]);win();}
+ if(A==='fail'){bags=0;renderBags();fail();}
+ if(['hint','hint1','hint2'].includes(A)){requestHint();await new Promise(r=>setTimeout(r,950));if(A==='hint2'){requestHint();await new Promise(r=>setTimeout(r,950));}}
+ if(['ayou_open','stuck1','stuck2'].includes(A)){sayAyou(AYOU[A==='ayou_open'?'open':A]);if(A==='ayou_open')react('孩子是她亲戚的，偶尔来。');}
+ if(A==='lock'){lockUntil=performance.now()+LOCK_MS;$('lockOverlay').hidden=false;}
+ if(['stars3','stars1'].includes(A)){Object.keys(REVEALS).forEach(reveal);for(const k of ['height_marks','toothbrushes','nametag']){found.add(k);thumbnail(k);}finishedSeconds=A==='stars3'?90:260;wrongCount=A==='stars3'?0:2;renderSlots();win();}
+ if(['picturebook','slippers','stool','minibag'].includes(A))look(A);
+ if(A==='tutorial')startTutorial(true);
+ window.autoReady=true;
+}
+auto();
+
+</script></body></html>
+
+
+
