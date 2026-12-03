@@ -75,8 +75,8 @@ button{font:inherit;cursor:pointer}button:disabled{cursor:default;background:#c8
 @media(max-width:390px){.slot{width:39px}.slotPic{width:36px;height:36px}#slots{gap:4px}.slotLabel{font-size:10px}#ayouBubble{top:130px;font-size:12px}#zhouPop{top:185px}#bags{gap:5px;font-size:12px}#bags strong{font-size:18px}}
 </style></head><body>
 <div id="wrap">
- <div id="view"><div id="stage"><img id="bg" src="repaint/room_closed_v35.webp" alt="302 房间"></div></div>
- <div id="top"><div class="hud"><span id="ayouFrame"><img id="ayouPortrait" src="assets/ayou_normal.webp" alt="阿柚：平常"></span><div id="ayouBubble" role="status" aria-live="polite"></div><div id="slots" aria-label="证物槽"><div class="slot">?</div><div class="slot">?</div><div class="slot">?</div></div></div><div id="claim">本关说辞　周姨：「孩子是她亲戚的，偶尔来。」</div><div id="guide">点东西细看，确定不对劲再按指认。</div><div id="zhouPop" hidden><span id="zhouFrame"><img id="portrait" src="assets/zhouyi_calm.webp" alt="周姨：淡定"></span><div id="reaction" role="status"></div></div></div>
+ <div id="view"><div id="stage"><img id="bg" src="v52ca9b6d/repaint/room_closed_v35.webp" alt="302 房间"></div></div>
+ <div id="top"><div class="hud"><span id="ayouFrame"><img id="ayouPortrait" src="v52ca9b6d/assets/ayou_normal.webp" alt="阿柚：平常"></span><div id="ayouBubble" role="status" aria-live="polite"></div><div id="slots" aria-label="证物槽"><div class="slot">?</div><div class="slot">?</div><div class="slot">?</div></div></div><div id="claim">本关说辞　周姨：「孩子是她亲戚的，偶尔来。」</div><div id="guide">点东西细看，确定不对劲再按指认。</div><div id="zhouPop" hidden><span id="zhouFrame"><img id="portrait" src="v52ca9b6d/assets/zhouyi_calm.webp" alt="周姨：淡定"></span><div id="reaction" role="status"></div></div></div>
  <div id="bottom"><div id="bags" aria-label="证物袋"></div><button id="hint">放大镜（测试广告）</button></div>
   <div class="modal on" id="intro"><div class="card"><div class="tx">
     <h3>第5关 · 302</h3>
@@ -95,28 +95,28 @@ button{font:inherit;cursor:pointer}button:disabled{cursor:default;background:#c8
   <div class="modal" id="end"><div class="card"><div class="tx" id="endT"></div><div class="bt" id="endB"></div></div></div>
 <div id="swipeHint" hidden>← 左右滑动看全屋 →</div><div id="toast" role="status"></div><div id="tutorial" role="status"></div><div id="hintLabel">好像在这附近……</div></div><script>
 const HOT = {"size": [1920, 1080], "A": {"picturebook": [1138, 628, 123, 26], "slippers": [250, 602, 137, 78], "stool": [1307, 524, 63, 98], "minibag": [960, 739, 127, 247], "boxes": [1128, 314, 141, 148], "pillow": [1185, 517, 103, 66], "bath_door": [998, 128, 121, 421], "fridge": [551, 216, 152, 344], "height_marks": [1151, 317, 113, 64], "toothbrushes": [1010, 256, 64, 53], "nametag": [1207, 534, 79, 36], "duck": [1439, 531, 25, 32], "drawings": [1284, 316, 103, 69], "storage_cabinet": [416, 551, 60, 97], "painting": [1419, 605, 222, 235], "kid_table": [1161, 703, 157, 66], "kid_bed": [1382, 470, 145, 241], "boots": [271, 715, 105, 71], "kettle": [727, 326, 51, 51]}, "B": {"picturebook": [1138, 628, 123, 26], "slippers": [250, 602, 137, 78], "stool": [1307, 524, 63, 98], "minibag": [960, 739, 127, 247], "boxes": [419, 628, 261, 164], "pillow": [1190, 499, 101, 80], "bath_door": [1080, 118, 55, 430], "fridge": [551, 216, 152, 344], "height_marks": [1151, 317, 113, 64], "toothbrushes": [1010, 256, 64, 53], "nametag": [1207, 534, 79, 36], "duck": [1439, 531, 25, 32], "drawings": [1284, 316, 103, 69], "storage_cabinet": [416, 551, 60, 97], "painting": [1419, 605, 222, 235], "kid_table": [1161, 703, 157, 66], "kid_bed": [1382, 470, 145, 241], "boots": [271, 715, 105, 71], "kettle": [727, 326, 51, 51]}, "closed": {"picturebook": [1138, 628, 123, 26], "slippers": [250, 602, 137, 78], "stool": [1307, 524, 63, 98], "minibag": [960, 739, 127, 247], "boxes": [1128, 314, 141, 148], "pillow": [1185, 517, 103, 66], "bath_door": [998, 128, 121, 421], "fridge": [551, 216, 152, 344], "height_marks": [1151, 317, 113, 64], "toothbrushes": [1010, 256, 64, 53], "nametag": [1207, 534, 79, 36], "duck": [1439, 531, 25, 32], "drawings": [1284, 316, 103, 69], "storage_cabinet": [416, 551, 60, 97], "painting": [1419, 605, 222, 235], "kid_table": [1161, 703, 157, 66], "kid_bed": [1382, 470, 145, 241], "boots": [271, 715, 105, 71], "kettle": [727, 326, 51, 51]}, "open": {"picturebook": [1138, 628, 123, 26], "slippers": [250, 602, 137, 78], "stool": [1307, 524, 63, 98], "minibag": [960, 739, 127, 247], "boxes": [419, 628, 261, 164], "pillow": [1190, 499, 101, 80], "bath_door": [1080, 118, 55, 430], "fridge": [551, 216, 152, 344], "height_marks": [1151, 317, 113, 64], "toothbrushes": [1010, 256, 64, 53], "nametag": [1207, 534, 79, 36], "duck": [1439, 531, 25, 32], "drawings": [1284, 316, 103, 69], "storage_cabinet": [416, 551, 60, 97], "painting": [1419, 605, 222, 235], "kid_table": [1161, 703, 157, 66], "kid_bed": [1382, 470, 145, 241], "boots": [271, 715, 105, 71], "kettle": [727, 326, 51, 51]}, "stylized": false};
-const LAYERS = {"size": [1920, 1080], "items": {"boxes": {"x": 229, "y": 279, "w": 1096, "h": 695, "src": "repaint/layer_boxes.webp", "evidence": "height_marks"}, "pillow": {"x": 229, "y": 476, "w": 1102, "h": 225, "src": "repaint/layer_pillow.webp", "evidence": "nametag"}, "bath_door": {"x": 229, "y": 105, "w": 938, "h": 596, "src": "repaint/layer_bath_door.webp", "evidence": "toothbrushes"}, "fridge": {"x": 229, "y": 180, "w": 518, "h": 521, "src": "repaint/layer_fridge.webp", "evidence": "fridge"}}};
+const LAYERS = {"size": [1920, 1080], "items": {"boxes": {"x": 229, "y": 279, "w": 1096, "h": 695, "src": "v52ca9b6d/repaint/layer_boxes.webp", "evidence": "height_marks"}, "pillow": {"x": 229, "y": 476, "w": 1102, "h": 225, "src": "v52ca9b6d/repaint/layer_pillow.webp", "evidence": "nametag"}, "bath_door": {"x": 229, "y": 105, "w": 938, "h": 596, "src": "v52ca9b6d/repaint/layer_bath_door.webp", "evidence": "toothbrushes"}, "fridge": {"x": 229, "y": 180, "w": 518, "h": 521, "src": "v52ca9b6d/repaint/layer_fridge.webp", "evidence": "fridge"}}};
 // v3.5 可调参数（秒、次、毫秒）
 const STAR3_SECONDS=180, STAR3_WRONG=0, STAR2_SECONDS=360, STAR2_WRONG=1;
 const AD_MS=3000, SWEEP_RIGHT_MS=1200, SWEEP_RETURN_MS=600;
 const STUCK1_MS=15000, STUCK2_MS=35000, SPEECH_MS=2500;
 const MAX_BAGS = 4;
 const ITEMS = {
- minibag:{"t": "卡通小帆布包", "img": "repaint/zoom_minibag_v35.webp", "type": "decoy", "d": "卡通图案的小帆布包。拉开一角：里面是摄影器材的泡棉内胆和镜头槽。"},
- stool:{"t": "窗边的小矮凳", "img": "repaint/zoom_stool.webp", "type": "decoy", "d": "小矮凳，凳面有一圈圆形水印，边上沾着干土，大小正好对得上旁边的花盆。"},
- slippers:{"t": "未拆封的小拖鞋", "img": "repaint/zoom_slippers.webp", "type": "decoy", "d": "一双小号拖鞋，还装在透明袋里，封口完好，袋子上印着「客用 一次性」。"},
- picturebook:{"t": "少儿绘本", "img": "repaint/zoom_picturebook.webp", "type": "decoy", "d": "童趣封面。翻开扉页，印着「审稿样书」，审稿栏里写满了构图和配色的修改意见。"},
- height_marks:{t:"门框边的身高线",img:"repaint/zoom_height_marks.webp",type:"evidence",d:"门框边三道铅笔主线：「3岁 2022.6」「4岁 2023.6」「5岁 2024.6」。主线之间，每个月都有一道细刻度，旁边的日期全是星期三。最上面红蜡笔写着「朵朵」。"},
- toothbrushes:{t:"固定在墙上的牙刷架",img:"repaint/zoom_toothbrushes.webp",type:"evidence",d:"墙上用螺丝钉着一个双孔牙刷架。一支大人的蓝牙刷；一支儿童粉色小牙刷，刷毛已经用得往外翻了。"},
- nametag:{t:"矮柜上的小木牌",img:"repaint/zoom_nametag.webp",type:"evidence",d:"矮柜格子上粘着一块木牌，红蜡笔写着「朵朵」。四角的胶带已经发黄，木牌周围的柜面晒出了一圈印子。"},
- fridge:{t:"冰箱",img:"repaint/zoom_fridge_open.webp",type:"decoy",d:"三瓶矿泉水，一盒鸡蛋，盘子里半个西瓜，切面还新鲜。"},
+ minibag:{"t": "卡通小帆布包", "img": "v52ca9b6d/repaint/zoom_minibag_v35.webp", "type": "decoy", "d": "卡通图案的小帆布包。拉开一角：里面是摄影器材的泡棉内胆和镜头槽。"},
+ stool:{"t": "窗边的小矮凳", "img": "v52ca9b6d/repaint/zoom_stool.webp", "type": "decoy", "d": "小矮凳，凳面有一圈圆形水印，边上沾着干土，大小正好对得上旁边的花盆。"},
+ slippers:{"t": "未拆封的小拖鞋", "img": "v52ca9b6d/repaint/zoom_slippers.webp", "type": "decoy", "d": "一双小号拖鞋，还装在透明袋里，封口完好，袋子上印着「客用 一次性」。"},
+ picturebook:{"t": "少儿绘本", "img": "v52ca9b6d/repaint/zoom_picturebook.webp", "type": "decoy", "d": "童趣封面。翻开扉页，印着「审稿样书」，审稿栏里写满了构图和配色的修改意见。"},
+ height_marks:{t:"门框边的身高线",img:"v52ca9b6d/repaint/zoom_height_marks.webp",type:"evidence",d:"门框边三道铅笔主线：「3岁 2022.6」「4岁 2023.6」「5岁 2024.6」。主线之间，每个月都有一道细刻度，旁边的日期全是星期三。最上面红蜡笔写着「朵朵」。"},
+ toothbrushes:{t:"固定在墙上的牙刷架",img:"v52ca9b6d/repaint/zoom_toothbrushes.webp",type:"evidence",d:"墙上用螺丝钉着一个双孔牙刷架。一支大人的蓝牙刷；一支儿童粉色小牙刷，刷毛已经用得往外翻了。"},
+ nametag:{t:"矮柜上的小木牌",img:"v52ca9b6d/repaint/zoom_nametag.webp",type:"evidence",d:"矮柜格子上粘着一块木牌，红蜡笔写着「朵朵」。四角的胶带已经发黄，木牌周围的柜面晒出了一圈印子。"},
+ fridge:{t:"冰箱",img:"v52ca9b6d/repaint/zoom_fridge_open.webp",type:"decoy",d:"三瓶矿泉水，一盒鸡蛋，盘子里半个西瓜，切面还新鲜。"},
  storage_cabinet:{type:"plain",d:"一柜子杂物。"},
- painting:{t:"画架上的画",img:"repaint/zoom_painting.webp",type:"decoy",d:"一个撑伞男人的背影。右下角有一行铅笔小字：「出版社插图·第12页」。"},
+ painting:{t:"画架上的画",img:"v52ca9b6d/repaint/zoom_painting.webp",type:"decoy",d:"一个撑伞男人的背影。右下角有一行铅笔小字：「出版社插图·第12页」。"},
  kid_table:{type:"plain",d:"一把蜡笔，几张白纸。"},
  kettle:{type:"plain",d:"电水壶，还温着。"},
  boots:{type:"plain",d:"大人的绿雨靴，沾着泥。"},
- duck:{t:"小床上的小黄鸭",img:"repaint/zoom_duck.webp",type:"decoy",d:"一只橡胶小黄鸭，有点旧，鸭嘴掉了漆。"},
- drawings:{t:"墙上的蜡笔画",img:"repaint/zoom_drawings.webp",type:"decoy",d:"两张蜡笔画，一张小花，一张小猫。没写名字，也没写日期。"}
+ duck:{t:"小床上的小黄鸭",img:"v52ca9b6d/repaint/zoom_duck.webp",type:"decoy",d:"一只橡胶小黄鸭，有点旧，鸭嘴掉了漆。"},
+ drawings:{t:"墙上的蜡笔画",img:"v52ca9b6d/repaint/zoom_drawings.webp",type:"decoy",d:"两张蜡笔画，一张小花，一张小猫。没写名字，也没写日期。"}
 };
 const REVEALS={boxes:{evidence:"height_marks",text:"挪开纸箱"},pillow:{evidence:"nametag",text:"掀开小毯子"},bath_door:{evidence:"toothbrushes",text:"推开门"},fridge:{evidence:"fridge",text:""}};
 const WRONG={picturebook:"那是她画画用的书，跟孩子有啥关系？",slippers:"客人来备的，还没拆呢，你看清楚。",stool:"那是放花盆的，你看那水印。",minibag:"那是她装相机的包，小归小，可不是书包。",duck:"一个玩具鸭子能说明啥？亲戚家孩子来玩落下的呗。",drawings:"小孩来玩画两张画，贴墙上图个好看，咋了？",painting:"那是她画给出版社的，跟孩子有啥关系。",fridge:"冰箱里就水和鸡蛋，你看出啥了？",storage_cabinet:"一柜子杂物，翻它干啥。"};
@@ -159,7 +159,7 @@ function elapsedSeconds(){return finishedSeconds??(startedAt===null?0:(performan
 function formatTime(s){s=Math.floor(s);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
 function starCount(s,n){return s<=STAR3_SECONDS&&n<=STAR3_WRONG?3:s<=STAR2_SECONDS&&n<=STAR2_WRONG?2:1;}
 function progress(){lastProgress=performance.now();stuckStage=0;}
-function setAyou(face){$('ayouPortrait').src='assets/ayou_'+face+'.webp';$('ayouPortrait').alt='阿柚：'+({normal:'平常',proud:'得意',frown:'皱眉',surprised:'惊讶'}[face]);}
+function setAyou(face){$('ayouPortrait').src='v52ca9b6d/assets/ayou_'+face+'.webp';$('ayouPortrait').alt='阿柚：'+({normal:'平常',proud:'得意',frown:'皱眉',surprised:'惊讶'}[face]);}
 function quiet(){dialogueToken++;$('ayouBubble').classList.remove('visible');$('zhouPop').hidden=true;speechUntil=0;zhouUntil=0;}
 function sayAyou(text,face='normal'){if(currentCard){pendingSpeech={text,face};return;}quiet();pendingSpeech=null;setAyou(face);$('ayouBubble').textContent=text;$('ayouBubble').classList.add('visible');speechUntil=performance.now()+SPEECH_MS;}
 function startGame(){if(startedAt!==null)return;startedAt=performance.now();progress();sayAyou(AYOU.open);react('我早说了，人家亲戚的孩子。');}
@@ -177,7 +177,7 @@ setInterval(()=>{const now=performance.now();
 function renderBags(){$('bags').innerHTML=`<svg viewBox="0 0 38 46" aria-hidden="true"><path d="M7 3h24l-2 8 3 31H6l3-31Z" fill="#c59a5b" stroke="#79562c" stroke-width="2"/><path d="M7 3l12 7 12-7M9 11h20" fill="none" stroke="#79562c" stroke-width="1.5"/><path d="M8 14h22v5H8" fill="#8c382b"/><rect x="11" y="24" width="16" height="12" rx="1" fill="#eee1bf"/><path d="M14 28h10m-10 4h7" stroke="#8a7250"/></svg><span>证物袋</span><strong>×${bags}</strong>`;$('bags').setAttribute('aria-label',`证物袋，剩余${bags}个`);}
 const EVIDENCE_NAMES={height_marks:'身高线',toothbrushes:'牙刷',nametag:'木牌'};
 function renderSlots(){for(let i=0;i<3;i++){const slot=$('slots').children[i],k=[...found][i],pic=document.createElement('div'),label=document.createElement('small');pic.className='slotPic';label.className='slotLabel';if(k&&!flying.has(k)){const im=new Image();im.src=thumbnail(k);im.alt=EVIDENCE_NAMES[k];pic.append(im);}else pic.textContent='?';label.textContent=k?EVIDENCE_NAMES[k]:`证物${i+1}`;slot.replaceChildren(pic,label);slot.setAttribute('aria-label',label.textContent);}}
-function updatePortrait(){$('portrait').src='assets/zhouyi_'+(found.size===3?'silent':found.size===2?'sweat':'calm')+'.webp';$('portrait').alt='周姨：'+(found.size===3?'不吭声':found.size===2?'擦汗':'淡定');}
+function updatePortrait(){$('portrait').src='v52ca9b6d/assets/zhouyi_'+(found.size===3?'silent':found.size===2?'sweat':'calm')+'.webp';$('portrait').alt='周姨：'+(found.size===3?'不吭声':found.size===2?'擦汗':'淡定');}
 function toast(s,ms=1400){const t=$('toast');t.textContent=s;t.style.display='block';clearTimeout(t._t);t._t=setTimeout(()=>t.style.display='none',ms);}
 function closeM(id){$(id).classList.remove('on');if(id==='intro'){entrancePromise=enterScene();}if(id==='look'){currentCard=null;if(tutorialStep===2){tutorialStep=0;$('cardCoach').hidden=true;}}}
 function startTutorial(force=false,keepPan=false){if(!force){try{if(localStorage.getItem(TUTORIAL_KEY))return;}catch{}}tutorialStep=1;$('tutorial').textContent='点开看看。';$('tutorial').classList.add('on');layout();if(!keepPan)focusKey('painting');}
