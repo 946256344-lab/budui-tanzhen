@@ -2,7 +2,7 @@
   "id": "L5",
   "title": "第5关 · 302",
   "intro": "下个周三下午。阿柚扮成燃气检查员，周姨给开了门。\n屋里没人。\n\n这关要证明：孩子就住在这。",
-  "background": "vc7defb5eba96/img/L5/room_closed_v36.webp",
+  "background": "v0eea951ec0ec/img/L5/room_closed_v36.webp",
   "hotspots": {
     "size": [
       1920,
@@ -252,7 +252,7 @@
         "y": 279,
         "w": 1096,
         "h": 695,
-        "src": "vc7defb5eba96/img/L5/layer_boxes_v36.webp",
+        "src": "v0eea951ec0ec/img/L5/layer_boxes_v36.webp",
         "evidence": "height_marks"
       },
       "pillow": {
@@ -260,7 +260,7 @@
         "y": 476,
         "w": 1102,
         "h": 225,
-        "src": "vc7defb5eba96/img/L5/layer_pillow_v36.webp",
+        "src": "v0eea951ec0ec/img/L5/layer_pillow_v36.webp",
         "evidence": "nametag"
       },
       "bath_door": {
@@ -268,7 +268,7 @@
         "y": 105,
         "w": 938,
         "h": 596,
-        "src": "vc7defb5eba96/img/L5/layer_bath_door_v36.webp",
+        "src": "v0eea951ec0ec/img/L5/layer_bath_door_v36.webp",
         "evidence": "toothbrushes"
       },
       "fridge": {
@@ -276,7 +276,7 @@
         "y": 180,
         "w": 518,
         "h": 521,
-        "src": "vc7defb5eba96/img/L5/layer_fridge_v36.webp",
+        "src": "v0eea951ec0ec/img/L5/layer_fridge_v36.webp",
         "evidence": "fridge"
       }
     }
@@ -284,35 +284,35 @@
   "items": {
     "minibag": {
       "t": "卡通小帆布包",
-      "img": "vc7defb5eba96/img/L5/zoom_minibag_v35.webp",
+      "img": "v0eea951ec0ec/img/L5/zoom_minibag_v35.webp",
       "type": "decoy",
       "d": "卡通图案的小帆布包。拉开一角：里面是摄影器材的泡棉内胆和镜头槽。",
       "wrong": "那是她装相机的包，小归小，可不是书包。"
     },
     "stool": {
       "t": "窗边的小矮凳",
-      "img": "vc7defb5eba96/img/L5/zoom_stool.webp",
+      "img": "v0eea951ec0ec/img/L5/zoom_stool.webp",
       "type": "decoy",
       "d": "小矮凳，凳面有一圈圆形水印，边上沾着干土，大小正好对得上旁边的花盆。",
       "wrong": "那是放花盆的，你看那水印。"
     },
     "slippers": {
       "t": "未拆封的小拖鞋",
-      "img": "vc7defb5eba96/img/L5/zoom_slippers.webp",
+      "img": "v0eea951ec0ec/img/L5/zoom_slippers.webp",
       "type": "decoy",
       "d": "一双小号拖鞋，还装在透明袋里，封口完好，袋子上印着「客用 一次性」。",
       "wrong": "客人来备的，还没拆呢，你看清楚。"
     },
     "picturebook": {
       "t": "少儿绘本",
-      "img": "vc7defb5eba96/img/L5/zoom_picturebook.webp",
+      "img": "v0eea951ec0ec/img/L5/zoom_picturebook.webp",
       "type": "decoy",
       "d": "童趣封面。翻开扉页，印着「审稿样书」，审稿栏里写满了构图和配色的修改意见。",
       "wrong": "那是她画画用的书，跟孩子有啥关系？"
     },
     "height_marks": {
       "t": "门框边的身高线",
-      "img": "vc7defb5eba96/img/L5/zoom_height_marks.webp",
+      "img": "v0eea951ec0ec/img/L5/zoom_height_marks.webp",
       "type": "evidence",
       "d": "门框边三道铅笔主线：「3岁 2022.6」「4岁 2023.6」「5岁 2024.6」。主线之间，每个月都有一道细刻度，旁边的日期全是星期三。最上面红蜡笔写着「朵朵」。",
       "slotLabel": "身高线",
@@ -322,11 +322,11 @@
         700,
         405
       ],
-      "thumbnail": "vc7defb5eba96/img/L5/thumb_height_marks.webp"
+      "thumbnail": "v0eea951ec0ec/img/L5/thumb_height_marks.webp"
     },
     "toothbrushes": {
       "t": "固定在墙上的牙刷架",
-      "img": "vc7defb5eba96/img/L5/zoom_toothbrushes.webp",
+      "img": "v0eea951ec0ec/img/L5/zoom_toothbrushes.webp",
       "type": "evidence",
       "d": "墙上用螺丝钉着一个双孔牙刷架。一支大人的蓝牙刷；一支儿童粉色小牙刷，刷毛已经用得往外翻了。",
       "slotLabel": "牙刷",
@@ -336,11 +336,11 @@
         570,
         770
       ],
-      "thumbnail": "vc7defb5eba96/img/L5/thumb_toothbrushes.webp"
+      "thumbnail": "v0eea951ec0ec/img/L5/thumb_toothbrushes.webp"
     },
     "nametag": {
       "t": "矮柜上的小木牌",
-      "img": "vc7defb5eba96/img/L5/zoom_nametag.webp",
+      "img": "v0eea951ec0ec/img/L5/zoom_nametag.webp",
       "type": "evidence",
       "d": "矮柜格子上粘着一块木牌，红蜡笔写着「朵朵」。四角的胶带已经发黄，木牌周围的柜面晒出了一圈印子。",
       "slotLabel": "木牌",
@@ -350,11 +350,11 @@
         745,
         315
       ],
-      "thumbnail": "vc7defb5eba96/img/L5/thumb_nametag.webp"
+      "thumbnail": "v0eea951ec0ec/img/L5/thumb_nametag.webp"
     },
     "fridge": {
       "t": "冰箱",
-      "img": "vc7defb5eba96/img/L5/zoom_fridge_open.webp",
+      "img": "v0eea951ec0ec/img/L5/zoom_fridge_open.webp",
       "type": "decoy",
       "d": "三瓶矿泉水，一盒鸡蛋，盘子里半个西瓜，切面还新鲜。",
       "wrong": "冰箱里就水和鸡蛋，你看出啥了？",
@@ -370,7 +370,7 @@
     },
     "painting": {
       "t": "画架上的画",
-      "img": "vc7defb5eba96/img/L5/zoom_painting.webp",
+      "img": "v0eea951ec0ec/img/L5/zoom_painting.webp",
       "type": "decoy",
       "d": "一个撑伞男人的背影。右下角有一行铅笔小字：「出版社插图·第12页」。",
       "wrong": "那是她画给出版社的，跟孩子有啥关系。"
@@ -389,14 +389,14 @@
     },
     "duck": {
       "t": "小床上的小黄鸭",
-      "img": "vc7defb5eba96/img/L5/zoom_duck.webp",
+      "img": "v0eea951ec0ec/img/L5/zoom_duck.webp",
       "type": "decoy",
       "d": "一只橡胶小黄鸭，有点旧，鸭嘴掉了漆。",
       "wrong": "一个玩具鸭子能说明啥？亲戚家孩子来玩落下的呗。"
     },
     "drawings": {
       "t": "墙上的蜡笔画",
-      "img": "vc7defb5eba96/img/L5/zoom_drawings.webp",
+      "img": "v0eea951ec0ec/img/L5/zoom_drawings.webp",
       "type": "decoy",
       "d": "两张蜡笔画，一张小花，一张小猫。没写名字，也没写日期。",
       "wrong": "小孩来玩画两张画，贴墙上图个好看，咋了？"
@@ -448,9 +448,9 @@
   "owner": {
     "name": "周姨",
     "faces": {
-      "calm": "vc7defb5eba96/img/L5/zhouyi_calm.webp",
-      "sweat": "vc7defb5eba96/img/L5/zhouyi_sweat.webp",
-      "silent": "vc7defb5eba96/img/L5/zhouyi_silent.webp"
+      "calm": "v0eea951ec0ec/img/L5/zhouyi_calm.webp",
+      "sweat": "v0eea951ec0ec/img/L5/zhouyi_sweat.webp",
+      "silent": "v0eea951ec0ec/img/L5/zhouyi_silent.webp"
     },
     "open": "我早说了，人家亲戚的孩子。",
     "right": [
@@ -463,10 +463,10 @@
   "ayou": {
     "name": "阿柚",
     "faces": {
-      "normal": "vc7defb5eba96/img/L5/ayou_normal.webp",
-      "frown": "vc7defb5eba96/img/L5/ayou_frown.webp",
-      "proud": "vc7defb5eba96/img/L5/ayou_proud.webp",
-      "surprised": "vc7defb5eba96/img/L5/ayou_surprised.webp"
+      "normal": "v0eea951ec0ec/img/L5/ayou_normal.webp",
+      "frown": "v0eea951ec0ec/img/L5/ayou_frown.webp",
+      "proud": "v0eea951ec0ec/img/L5/ayou_proud.webp",
+      "surprised": "v0eea951ec0ec/img/L5/ayou_surprised.webp"
     },
     "lines": {
       "open": "『偶尔来』？嘴会编，日子的痕迹不会。",

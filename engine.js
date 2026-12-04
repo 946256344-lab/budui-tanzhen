@@ -21,7 +21,7 @@ document.addEventListener('pointerdown',e=>{if(e.pointerType==='touch')window.fr
 function message(text){$('notice').textContent=text;$('notice').classList.add('visible');clearTimeout(message.timer);message.timer=setTimeout(()=>$('notice').classList.remove('visible'),1800);}
 function baseScreen(type){screen='transition';window.levelFrame=null;$('content').replaceChildren();screen=type;$('app').dataset.screen=type;$('content').className=type;$('home').hidden=type==='title';$('home').disabled=false;}
 function title(){
- baseScreen('title');$('app').style.setProperty('--scene',`url("${data.titleBackground||'vc7defb5eba96/img/title_bg.webp'}")`);
+ baseScreen('title');$('app').style.setProperty('--scene',`url("${data.titleBackground||'v0eea951ec0ec/img/title_bg.webp'}")`);
  const group=el('div','title-inner');group.append(el('div','eyebrow','一间屋子，一句说辞，三个破绽'),el('h1','','不对劲\n侦探'),el('p','subtitle','日子的痕迹，不会说谎。'));
  group.append(button('开始',()=>startFresh()),button('继续',()=>continueGame(),'secondary'));
  group.lastChild.disabled=!readSave();group.append(button('从头开始',()=>{resetProgress();startFresh();},'small'));
@@ -80,7 +80,7 @@ $('home').onclick=goHome;
 // A single history guard gives Android Back an in-game dismissal path.
 history.replaceState({detective:true},'');history.pushState({detective:true},'');
 window.addEventListener('popstate',()=>{if(screen==='level'){
- const w=window.levelFrame?.contentWindow;if(w?.levelSnapshot?.().tutorialStep)goHome();else if(w?.levelSnapshot?.().currentCard){w.closeM('look');}else goHome();
+ const w=window.levelFrame?.contentWindow;if(w?.levelSnapshot?.().tutorialStep)goHome();else if(w?.levelSnapshot?.().currentCard){w.closeM('look');}else if(w?.levelSnapshot?.().containerStack?.length){w.containerBack();}else goHome();
  }else if(screen!=='title')goHome();history.pushState({detective:true},'');});
 window.addEventListener('keydown',e=>{if(e.key==='Escape')goHome();});
 async function boot(){

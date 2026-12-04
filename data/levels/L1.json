@@ -1,7 +1,7 @@
 {
   "id": "L1",
   "title": "第1关 · 客厅·周三晚",
-  "background": "vc7defb5eba96/img/home/L1_A.webp",
+  "background": "v0eea951ec0ec/img/home/E/L1_A.webp",
   "size": [
     1920,
     1080
@@ -12,151 +12,307 @@
       1080
     ],
     "A": {
-      "watch": [
-        427,
-        496,
-        94,
-        128
-      ],
-      "tablet": [
-        1045,
-        615,
-        183,
-        185
-      ],
-      "speaker": [
-        1639,
-        566,
-        149,
-        161
-      ],
-      "tv_drawer": [
-        1422,
-        774,
-        64,
-        85
-      ],
-      "basket": [
-        921,
-        906,
-        160,
-        127
-      ],
       "calendar": [
-        277,
-        234,
-        124,
-        207
+        342,
+        35,
+        118,
+        171
       ],
-      "glass": [
-        148,
-        602,
-        171,
-        139
+      "umbrella_stand_pair": [
+        0,
+        335,
+        112,
+        180
+      ],
+      "entry_cabinet_drawer": [
+        461,
+        337,
+        130,
+        70
       ],
       "shoes": [
-        0,
-        882,
-        183,
-        112
+        305,
+        465,
+        120,
+        94
       ],
-      "tickets": [
-        678,
-        755,
-        50,
-        44
+      "fridge_chore_board": [
+        656,
+        119,
+        110,
+        104
+      ],
+      "labeled_coffee_jar": [
+        782,
+        226,
+        96,
+        78
+      ],
+      "sideboard_cabinet_door": [
+        910,
+        318,
+        65,
+        58
       ],
       "shawl": [
-        381,
-        469,
-        145,
-        219
+        1000,
+        195,
+        160,
+        158
+      ],
+      "watch": [
+        1000,
+        215,
+        155,
+        150
+      ],
+      "paired_ceramic_mugs": [
+        235,
+        630,
+        120,
+        100
+      ],
+      "glass": [
+        220,
+        803,
+        155,
+        116
+      ],
+      "cotton_throw_blanket": [
+        548,
+        468,
+        160,
+        170
+      ],
+      "tickets": [
+        882,
+        510,
+        100,
+        54
       ],
       "cushion": [
-        1028,
-        584,
-        229,
-        244
+        1130,
+        409,
+        210,
+        170
+      ],
+      "tablet": [
+        1110,
+        400,
+        210,
+        160
+      ],
+      "faulty_earbuds_case": [
+        900,
+        707,
+        86,
+        70
+      ],
+      "sofa_ac_note": [
+        1046,
+        662,
+        100,
+        71
+      ],
+      "basket": [
+        999,
+        824,
+        164,
+        130
+      ],
+      "danish_cookie_tin": [
+        1228,
+        796,
+        139,
+        110
+      ],
+      "tv_drawer": [
+        1580,
+        450,
+        108,
+        107
       ],
       "boxes_l1": [
-        1641,
-        523,
-        205,
-        224
+        1768,
+        380,
+        90,
+        100
+      ],
+      "speaker": [
+        1770,
+        380,
+        92,
+        100
+      ],
+      "unopened_moving_box": [
+        1780,
+        654,
+        135,
+        150
+      ],
+      "potted_fiddle_fig": [
+        1350,
+        83,
+        140,
+        230
+      ],
+      "ironed_blue_shirt": [
+        1502,
+        123,
+        117,
+        219
       ]
     },
     "B": {
-      "watch": [
-        427,
-        496,
-        94,
-        128
-      ],
-      "tablet": [
-        1045,
-        615,
-        183,
-        185
-      ],
-      "speaker": [
-        1639,
-        566,
-        149,
-        161
-      ],
-      "tv_drawer": [
-        1446,
-        791,
-        67,
-        90
-      ],
-      "basket": [
-        746,
-        924,
-        311,
-        156
-      ],
       "calendar": [
-        277,
-        234,
-        124,
-        207
+        342,
+        35,
+        118,
+        171
       ],
-      "glass": [
-        148,
-        602,
-        171,
-        139
+      "umbrella_stand_pair": [
+        0,
+        335,
+        112,
+        180
+      ],
+      "entry_cabinet_drawer": [
+        461,
+        337,
+        130,
+        70
       ],
       "shoes": [
-        0,
-        882,
-        183,
-        112
+        305,
+        465,
+        120,
+        94
       ],
-      "tickets": [
-        678,
-        755,
-        50,
-        44
+      "fridge_chore_board": [
+        656,
+        119,
+        110,
+        104
+      ],
+      "labeled_coffee_jar": [
+        782,
+        226,
+        96,
+        78
+      ],
+      "sideboard_cabinet_door": [
+        910,
+        318,
+        65,
+        58
       ],
       "shawl": [
-        390,
-        602,
-        144,
-        44
+        1000,
+        195,
+        160,
+        158
+      ],
+      "watch": [
+        1000,
+        215,
+        155,
+        150
+      ],
+      "paired_ceramic_mugs": [
+        235,
+        630,
+        120,
+        100
+      ],
+      "glass": [
+        220,
+        803,
+        155,
+        116
+      ],
+      "cotton_throw_blanket": [
+        548,
+        468,
+        160,
+        170
+      ],
+      "tickets": [
+        882,
+        510,
+        100,
+        54
       ],
       "cushion": [
-        1171,
-        770,
-        236,
-        252
+        1130,
+        409,
+        210,
+        170
+      ],
+      "tablet": [
+        1110,
+        400,
+        210,
+        160
+      ],
+      "faulty_earbuds_case": [
+        900,
+        707,
+        86,
+        70
+      ],
+      "sofa_ac_note": [
+        1046,
+        662,
+        100,
+        71
+      ],
+      "basket": [
+        999,
+        824,
+        164,
+        130
+      ],
+      "danish_cookie_tin": [
+        1228,
+        796,
+        139,
+        110
+      ],
+      "tv_drawer": [
+        1580,
+        450,
+        108,
+        107
       ],
       "boxes_l1": [
-        1723,
-        729,
-        197,
-        229
+        1768,
+        380,
+        90,
+        100
+      ],
+      "speaker": [
+        1770,
+        380,
+        92,
+        100
+      ],
+      "unopened_moving_box": [
+        1780,
+        654,
+        135,
+        150
+      ],
+      "potted_fiddle_fig": [
+        1350,
+        83,
+        140,
+        230
+      ],
+      "ironed_blue_shirt": [
+        1502,
+        123,
+        117,
+        219
       ]
     }
   },
@@ -166,103 +322,250 @@
       1080
     ],
     "items": {
-      "tv_drawer": {
-        "x": 1280,
-        "y": 723,
-        "w": 285,
-        "h": 195,
-        "src": "vc7defb5eba96/img/home/layer_tv_drawer.webp",
-        "evidence": "tv_drawer",
+      "shawl": {
+        "x": 860,
+        "y": 130,
+        "w": 400,
+        "h": 400,
+        "src": "v0eea951ec0ec/img/home/E/layer_shawl.webp",
+        "evidence": "watch",
         "z": 1
       },
-      "basket": {
-        "x": 683,
-        "y": 860,
-        "w": 440,
-        "h": 220,
-        "src": "vc7defb5eba96/img/home/layer_basket.webp",
-        "evidence": "basket",
+      "cushion": {
+        "x": 1030,
+        "y": 330,
+        "w": 400,
+        "h": 400,
+        "src": "v0eea951ec0ec/img/home/E/layer_cushion.webp",
+        "evidence": "tablet",
         "z": 2
       },
-      "shawl": {
-        "x": 351,
-        "y": 434,
-        "w": 247,
-        "h": 299,
-        "src": "vc7defb5eba96/img/home/layer_shawl.webp",
-        "evidence": "watch",
-        "z": 3
-      },
-      "cushion": {
-        "x": 1004,
-        "y": 561,
-        "w": 427,
-        "h": 486,
-        "src": "vc7defb5eba96/img/home/layer_cushion.webp",
-        "evidence": "tablet",
-        "z": 4
-      },
       "boxes_l1": {
-        "x": 1617,
-        "y": 498,
-        "w": 303,
-        "h": 484,
-        "src": "vc7defb5eba96/img/home/layer_boxes_l1.webp",
+        "x": 1420,
+        "y": 150,
+        "w": 500,
+        "h": 600,
+        "src": "v0eea951ec0ec/img/home/E/layer_boxes_l1.webp",
         "evidence": "speaker",
-        "z": 5
+        "z": 3
       }
     }
   },
   "items": {
+    "shawl": {
+      "t": "米色羊绒披肩",
+      "type": "cover",
+      "unlocks": [
+        "watch"
+      ],
+      "key": "shawl",
+      "title": "米色羊绒披肩"
+    },
     "watch": {
       "t": "充电中的智能手表",
       "type": "evidence",
-      "img": "vc7defb5eba96/img/home/zoom_watch.webp",
+      "img": "v0eea951ec0ec/img/home/E/zoom_watch.webp",
       "key": "watch",
       "title": "充电中的智能手表",
       "slotLabel": "手表",
       "d": "浅杏色智能手表，锁屏签名为「林晚」，连着家里 Wi-Fi 同步她手机上的企业微信。表盘时间 10月14日 周三 20:15。两条消息：「漫星插画 · 17:58 林晚 下班签退（11 楼）」；「18:20 行政通知：今晚 11 楼消杀断电，全员已清场，锁门至明早。」",
       "ayouRight": "抓到一个！早签退离司了，哪在赶图？",
       "ownerRight": "五点多就离司了？会不会……她是去附近咖啡馆画图，怕我催才说在公司？",
-      "thumbnail": "vc7defb5eba96/img/home/thumb_watch.webp"
+      "thumbnail": "v0eea951ec0ec/img/home/E/thumb_watch.webp"
+    },
+    "glass": {
+      "t": "红渍玻璃杯",
+      "type": "decoy",
+      "img": "v0eea951ec0ec/img/home/E/zoom_glass.webp",
+      "key": "glass",
+      "title": "红渍玻璃杯",
+      "d": "玻璃杯壁残留着暗红色液体痕迹，旁边的纸巾也染红了一块；紧挨着的空瓶标签印着「100% 冷压红石榴汁（生产日期：今日早晨）」。红色痕迹只是林晚今早出门前喝剩的石榴汁，与她今晚在不在公司无关。",
+      "wrong": "那是她早起爱喝的红石榴汁，今早我出门时看她刚倒了一杯。"
+    },
+    "calendar": {
+      "t": "10 月挂历",
+      "type": "decoy",
+      "img": "v0eea951ec0ec/img/home/E/zoom_calendar.webp",
+      "key": "calendar",
+      "title": "10 月挂历",
+      "d": "10 月份纸质挂历，整月每一个周三都被红笔重重画了圈，空白处有林晚的字迹：「周三组内例会 & 截稿日」。但林晚本来就跟贺铭说每周三要留司加班赶图，画圈只能说明她记着周三固定有事，不能证明她今晚不在公司。",
+      "wrong": "她每周三确实有组内例会，搬来第一天她就在日历上圈出来了。"
+    },
+    "shoes": {
+      "t": "深棕色男士皮鞋",
+      "type": "decoy",
+      "img": "v0eea951ec0ec/img/home/E/zoom_shoes.webp",
+      "key": "shoes",
+      "title": "深棕色男士皮鞋",
+      "d": "一双 42 码深棕色男士牛津皮鞋，鞋底干干净净从未下地，旁边塞着专柜尺码签（与贺铭鞋码一致），鞋盒便签写着「林晚购：给贺铭试搭下月订婚礼服」。这是林晚买给贺铭备选的新礼服鞋，不能证明有别的男人或她今晚不在公司。",
+      "wrong": "哦，这双是我尺码，她上周拉我去挑订婚礼服时买来给我试搭的。"
+    },
+    "entry_cabinet_drawer": {
+      "key": "entry_cabinet_drawer",
+      "t": "玄关矮柜小抽屉",
+      "title": "玄关矮柜小抽屉",
+      "type": "openable",
+      "container": {
+        "img": "v0eea951ec0ec/img/home/E/container_entry_cabinet_drawer.webp",
+        "size": [
+          900,
+          1200
+        ],
+        "hotspots": {
+          "zipper_card_pouch": [
+            150,
+            330,
+            600,
+            560
+          ]
+        }
+      }
+    },
+    "zipper_card_pouch": {
+      "key": "zipper_card_pouch",
+      "t": "拉链皮质卡包",
+      "title": "拉链皮质卡包",
+      "type": "openable",
+      "parent": "entry_cabinet_drawer",
+      "container": {
+        "img": "v0eea951ec0ec/img/home/E/container_zipper_card_pouch.webp",
+        "size": [
+          900,
+          1200
+        ],
+        "hotspots": {
+          "old_work_badge": [
+            150,
+            330,
+            600,
+            560
+          ]
+        }
+      }
+    },
+    "old_work_badge": {
+      "key": "old_work_badge",
+      "t": "留在家里的漫星工牌",
+      "title": "留在家里的漫星工牌",
+      "type": "decoy",
+      "d": "印着「漫星插画 · 视觉组 林晚」的实体塑料工牌，挂绳卷折收在卡包里；翻到卡套背面贴着行政部统一机打通知贴：「自今年 8 月起大厦全面启用人脸识别闸机，实体工牌停用，仅供留念」。她们公司早已改刷人脸进出、无需携带实体工牌，旧工牌留在家里不能证明她今晚不在公司。",
+      "wrong": "她们大厦八月就换人脸识别门禁了，这张旧工牌早不用带出门了。",
+      "parent": "zipper_card_pouch",
+      "img": "v0eea951ec0ec/img/home/E/zoom_old_work_badge.webp"
+    },
+    "sideboard_cabinet_door": {
+      "key": "sideboard_cabinet_door",
+      "t": "餐边柜下层木柜门",
+      "title": "餐边柜下层木柜门",
+      "type": "openable",
+      "container": {
+        "img": "v0eea951ec0ec/img/home/E/container_sideboard_cabinet_door.webp",
+        "size": [
+          900,
+          1200
+        ],
+        "hotspots": {
+          "velvet_watch_box": [
+            150,
+            330,
+            600,
+            560
+          ]
+        }
+      }
+    },
+    "velvet_watch_box": {
+      "key": "velvet_watch_box",
+      "t": "深灰丝绒单表盒",
+      "title": "深灰丝绒单表盒",
+      "type": "openable",
+      "parent": "sideboard_cabinet_door",
+      "container": {
+        "img": "v0eea951ec0ec/img/home/E/container_velvet_watch_box.webp",
+        "size": [
+          900,
+          1200
+        ],
+        "hotspots": {
+          "spare_watch_links": [
+            150,
+            330,
+            600,
+            560
+          ]
+        }
+      }
+    },
+    "spare_watch_links": {
+      "key": "spare_watch_links",
+      "t": "空表枕与备用钢表带",
+      "title": "空表枕与备用钢表带",
+      "type": "plain",
+      "d": "干净的表盒里，只留着两节备用表带。",
+      "parent": "velvet_watch_box",
+      "voice": "narrator"
+    },
+    "umbrella_stand_pair": {
+      "key": "umbrella_stand_pair",
+      "t": "伞桶里的两把伞",
+      "title": "伞桶里的两把伞",
+      "type": "plain",
+      "d": "黑长伞卷得笔挺，花折伞塞得像团泡菜。",
+      "voice": "narrator"
+    },
+    "fridge_chore_board": {
+      "key": "fridge_chore_board",
+      "t": "冰箱侧面家务磁吸板",
+      "title": "冰箱侧面家务磁吸板",
+      "type": "plain",
+      "d": "他掌勺她备菜，洗碗交给洗碗机。",
+      "voice": "ayou"
+    },
+    "labeled_coffee_jar": {
+      "key": "labeled_coffee_jar",
+      "t": "贴克数签的咖啡豆罐",
+      "title": "贴克数签的咖啡豆罐",
+      "type": "plain",
+      "d": "贺铭标了「每次18克」，喝咖啡像做报表。",
+      "voice": "narrator"
+    },
+    "paired_ceramic_mugs": {
+      "key": "paired_ceramic_mugs",
+      "t": "托盘里的一对马克杯",
+      "title": "托盘里的一对马克杯",
+      "type": "plain",
+      "d": "灰杯极简干净，白杯底蹭着一抹蓝颜料。",
+      "voice": "narrator"
+    },
+    "cushion": {
+      "t": "米白方抱枕",
+      "type": "cover",
+      "unlocks": [
+        "tablet"
+      ],
+      "key": "cushion",
+      "title": "米白方抱枕"
     },
     "tablet": {
       "t": "平板同步的打车行程",
       "type": "evidence",
-      "img": "vc7defb5eba96/img/home/zoom_tablet.webp",
+      "img": "v0eea951ec0ec/img/home/E/zoom_tablet.webp",
       "key": "tablet",
       "title": "平板同步的打车行程",
       "slotLabel": "打车单",
       "d": "林晚留在家里的绘画平板，登录着「林晚（本人实名）」的出行账号，实时同步手机订单：今日（10月14日 周三）18:30 上车：漫星大厦南门（公司） → 18:50 到达：梧桐里小区北门（乘车人：林晚本人，1人）。截至当前 20:15 无任何返程订单，账号共享定位仍停在「梧桐里小区」。",
       "ayouRight": "六点半就打车走了，根本没留公司。",
       "ownerRight": "梧桐里？那是城西的老居民区……她去那儿干什么，我从没听她提过。",
-      "thumbnail": "vc7defb5eba96/img/home/thumb_tablet.webp"
+      "thumbnail": "v0eea951ec0ec/img/home/E/thumb_tablet.webp"
     },
-    "speaker": {
-      "t": "智能音箱门锁通知",
-      "type": "evidence",
-      "img": "vc7defb5eba96/img/home/zoom_speaker.webp",
-      "key": "speaker",
-      "title": "智能音箱门锁通知",
-      "slotLabel": "门锁通知",
-      "d": "客厅带屏智能音箱，登录在「林晚的智能家居」账号下。屏幕【全部设备动态】弹出一处名为「梧桐里 3 栋 302 · 智能门锁」的记录：今日（10月14日 周三）18:52 验证通过：指纹开锁「林晚（右手拇指）」，门已从屋内反锁；截至 20:15 持续反锁中，无开门外出记录。",
-      "ayouRight": "实锤！本人指纹开锁，她人在302呢。",
-      "ownerRight": "她录了那扇门的指纹，现在还反锁在屋里……梧桐里 302 到底是谁家？",
-      "thumbnail": "vc7defb5eba96/img/home/thumb_speaker.webp"
-    },
-    "tv_drawer": {
-      "t": "电视柜抽屉",
+    "tickets": {
+      "t": "双人连座电影票根",
       "type": "decoy",
-      "interaction": "openable",
-      "unlocks": [
-        "tv_drawer"
-      ],
-      "img": "vc7defb5eba96/img/home/zoom_tv_drawer_open.webp",
-      "key": "tv_drawer",
-      "title": "电视柜抽屉",
-      "closedImg": "vc7defb5eba96/img/home/zoom_tv_drawer_closed.webp",
-      "d": "抽屉里整齐放着空调遥控器、两节未拆封的五号电池，以及上个月购买客厅电视的家电发票。都是两人搬家时一起置办的日常杂物，没有任何外出或加班线索。",
-      "wrong": "这抽屉里都是我们上个月搬家一起买的遥控器和发票，没什么特别的。"
+      "img": "v0eea951ec0ec/img/home/E/zoom_tickets.webp",
+      "key": "tickets",
+      "title": "双人连座电影票根",
+      "d": "两张爱情片连座电影票根，票面场次印着「10月3日（周六）19:30」，背面还有贺铭字迹记下的商场停车位号「B2-048」。这是国庆假期贺铭和林晚一起看过的旧票根，不是今晚（10月14日周三）的行程。",
+      "wrong": "这是国庆假期我陪她去看的电影，票根我随手揣兜里掉沙发上了。"
     },
     "basket": {
       "t": "藤编收纳筐",
@@ -271,68 +574,66 @@
       "unlocks": [
         "basket"
       ],
-      "img": "vc7defb5eba96/img/home/zoom_basket_open.webp",
+      "img": "v0eea951ec0ec/img/home/E/zoom_basket.webp",
       "key": "basket",
       "title": "藤编收纳筐",
-      "closedImg": "vc7defb5eba96/img/home/zoom_basket_closed.webp",
       "d": "收纳筐里放着两包备用抽纸、一把家用指甲刀套装和一张超市会员卡。都是平放在客厅供两人随手取用的日用品，看不出任何异常。",
       "wrong": "那筐里就是备用的纸巾和家常杂物，平时我都随手拿。"
     },
-    "calendar": {
-      "t": "10 月挂历",
+    "faulty_earbuds_case": {
+      "key": "faulty_earbuds_case",
+      "t": "刻着缩写的蓝牙耳机仓",
+      "title": "刻着缩写的蓝牙耳机仓",
       "type": "decoy",
-      "img": "vc7defb5eba96/img/home/zoom_calendar.webp",
-      "key": "calendar",
-      "title": "10 月挂历",
-      "d": "10 月份纸质挂历，整月每一个周三都被红笔重重画了圈，空白处有林晚的字迹：「周三组内例会 & 截稿日」。但林晚本来就跟贺铭说每周三要留司加班赶图，画圈只能说明她记着周三固定有事，不能证明她今晚不在公司。",
-      "wrong": "她每周三确实有组内例会，搬来第一天她就在日历上圈出来了。"
+      "d": "白色降噪耳机充电仓，外壳刻着「LW」。掀开盖，两只耳机都在仓里，指示灯闪着故障黄灯；底座贴着林晚的便签：「左耳杂音，充不进电，周六送修」。常用耳机坏了，留在家里等送修，不能证明她今晚没在公司赶图。",
+      "wrong": "这副耳机前天左耳就坏了，她这两天换用旧的有线耳机。",
+      "img": "v0eea951ec0ec/img/home/E/zoom_faulty_earbuds_case.webp"
     },
-    "glass": {
-      "t": "红渍玻璃杯",
-      "type": "decoy",
-      "img": "vc7defb5eba96/img/home/zoom_glass.webp",
-      "key": "glass",
-      "title": "红渍玻璃杯",
-      "d": "玻璃杯壁残留着暗红色液体痕迹，旁边的纸巾也染红了一块；紧挨着的空瓶标签印着「100% 冷压红石榴汁（生产日期：今日早晨）」。红色痕迹只是林晚今早出门前喝剩的石榴汁，与她今晚在不在公司无关。",
-      "wrong": "那是她早起爱喝的红石榴汁，今早我出门时看她刚倒了一杯。"
+    "danish_cookie_tin": {
+      "key": "danish_cookie_tin",
+      "t": "蓝色圆铁盒",
+      "title": "蓝色圆铁盒",
+      "type": "openable",
+      "container": {
+        "img": "v0eea951ec0ec/img/home/E/container_danish_cookie_tin.webp",
+        "size": [
+          900,
+          1200
+        ],
+        "hotspots": {
+          "sewing_kit_in_tin": [
+            150,
+            330,
+            600,
+            560
+          ]
+        }
+      }
     },
-    "shoes": {
-      "t": "深棕色男士皮鞋",
-      "type": "decoy",
-      "img": "vc7defb5eba96/img/home/zoom_shoes.webp",
-      "key": "shoes",
-      "title": "深棕色男士皮鞋",
-      "d": "一双 42 码深棕色男士牛津皮鞋，鞋底干干净净从未下地，旁边塞着专柜尺码签（与贺铭鞋码一致），鞋盒便签写着「林晚购：给贺铭试搭下月订婚礼服」。这是林晚买给贺铭备选的新礼服鞋，不能证明有别的男人或她今晚不在公司。",
-      "wrong": "哦，这双是我尺码，她上周拉我去挑订婚礼服时买来给我试搭的。"
+    "sewing_kit_in_tin": {
+      "key": "sewing_kit_in_tin",
+      "t": "针线团与备用衬衫扣",
+      "title": "针线团与备用衬衫扣",
+      "type": "plain",
+      "d": "全国统一铁盒，果然没曲奇只有针线。",
+      "parent": "danish_cookie_tin",
+      "voice": "ayou"
     },
-    "tickets": {
-      "t": "双人连座电影票根",
-      "type": "decoy",
-      "img": "vc7defb5eba96/img/home/zoom_tickets.webp",
-      "key": "tickets",
-      "title": "双人连座电影票根",
-      "d": "两张爱情片连座电影票根，票面场次印着「10月3日（周六）19:30」，背面还有贺铭字迹记下的商场停车位号「B2-048」。这是国庆假期贺铭和林晚一起看过的旧票根，不是今晚（10月14日周三）的行程。",
-      "wrong": "这是国庆假期我陪她去看的电影，票根我随手揣兜里掉沙发上了。"
+    "sofa_ac_note": {
+      "key": "sofa_ac_note",
+      "t": "遥控器底座旁的温度贴",
+      "title": "遥控器底座旁的温度贴",
+      "type": "plain",
+      "d": "一个怕热一个怕凉，折中锁死二十五度。",
+      "voice": "ayou"
     },
-    "shawl": {
-      "t": "米色羊绒披肩",
-      "type": "cover",
-      "unlocks": [
-        "watch"
-      ],
-      "img": "vc7defb5eba96/img/home/zoom_shawl.webp",
-      "key": "shawl",
-      "title": "米色羊绒披肩"
-    },
-    "cushion": {
-      "t": "米白方抱枕",
-      "type": "cover",
-      "unlocks": [
-        "tablet"
-      ],
-      "img": "vc7defb5eba96/img/home/zoom_cushion.webp",
-      "key": "cushion",
-      "title": "米白方抱枕"
+    "cotton_throw_blanket": {
+      "key": "cotton_throw_blanket",
+      "t": "华夫格针织薄毯",
+      "title": "华夫格针织薄毯",
+      "type": "plain",
+      "d": "沙发窝出浅坑，薄毯是她追剧裹脚用的。",
+      "voice": "narrator"
     },
     "boxes_l1": {
       "t": "牛皮纸收纳盒",
@@ -340,9 +641,57 @@
       "unlocks": [
         "speaker"
       ],
-      "img": "vc7defb5eba96/img/home/zoom_boxes_l1.webp",
       "key": "boxes_l1",
       "title": "牛皮纸收纳盒"
+    },
+    "speaker": {
+      "t": "智能音箱门锁通知",
+      "type": "evidence",
+      "img": "v0eea951ec0ec/img/home/E/zoom_speaker.webp",
+      "key": "speaker",
+      "title": "智能音箱门锁通知",
+      "slotLabel": "门锁通知",
+      "d": "客厅带屏智能音箱，登录在「林晚的智能家居」账号下。屏幕【全部设备动态】弹出一处名为「梧桐里 3 栋 302 · 智能门锁」的记录：今日（10月14日 周三）18:52 验证通过：指纹开锁「林晚（右手拇指）」，门已从屋内反锁；截至 20:15 持续反锁中，无开门外出记录。",
+      "ayouRight": "实锤！本人指纹开锁，她人在302呢。",
+      "ownerRight": "她录了那扇门的指纹，现在还反锁在屋里……梧桐里 302 到底是谁家？",
+      "thumbnail": "v0eea951ec0ec/img/home/E/thumb_speaker.webp"
+    },
+    "tv_drawer": {
+      "t": "电视柜抽屉",
+      "type": "decoy",
+      "interaction": "openable",
+      "unlocks": [
+        "tv_drawer"
+      ],
+      "img": "v0eea951ec0ec/img/home/E/zoom_tv_drawer.webp",
+      "key": "tv_drawer",
+      "title": "电视柜抽屉",
+      "d": "抽屉里整齐放着空调遥控器、两节未拆封的五号电池，以及上个月购买客厅电视的家电发票。都是两人搬家时一起置办的日常杂物，没有任何外出或加班线索。",
+      "wrong": "这抽屉里都是我们上个月搬家一起买的遥控器和发票，没什么特别的。"
+    },
+    "unopened_moving_box": {
+      "key": "unopened_moving_box",
+      "t": "未拆封的搬家纸箱",
+      "title": "未拆封的搬家纸箱",
+      "type": "plain",
+      "d": "同居满月还剩一箱没拆，当代搬家常态。",
+      "voice": "ayou"
+    },
+    "potted_fiddle_fig": {
+      "key": "potted_fiddle_fig",
+      "t": "插着刻度牌的琴叶榕",
+      "title": "插着刻度牌的琴叶榕",
+      "type": "plain",
+      "d": "她买来配色的绿植，全靠贺铭定闹钟救活。",
+      "voice": "narrator"
+    },
+    "ironed_blue_shirt": {
+      "key": "ironed_blue_shirt",
+      "t": "挂烫机旁的浅蓝衬衫",
+      "title": "挂烫机旁的浅蓝衬衫",
+      "type": "plain",
+      "d": "贺铭明早穿的衬衫，领口熨得一丝不苟。",
+      "voice": "narrator"
     }
   },
   "reveals": {
@@ -382,9 +731,9 @@
   "owner": {
     "name": "贺铭",
     "faces": {
-      "calm": "vc7defb5eba96/img/chars/heming_calm.webp",
-      "worried": "vc7defb5eba96/img/chars/heming_worried.webp",
-      "shocked": "vc7defb5eba96/img/chars/heming_shocked.webp"
+      "calm": "v0eea951ec0ec/img/chars/heming_calm.webp",
+      "worried": "v0eea951ec0ec/img/chars/heming_worried.webp",
+      "shocked": "v0eea951ec0ec/img/chars/heming_shocked.webp"
     },
     "rightByItem": {
       "watch": "五点多就离司了？会不会……她是去附近咖啡馆画图，怕我催才说在公司？",
@@ -396,10 +745,10 @@
   "ayou": {
     "name": "阿柚",
     "faces": {
-      "normal": "vc7defb5eba96/img/chars/ayou_normal.webp",
-      "frown": "vc7defb5eba96/img/chars/ayou_frown.webp",
-      "proud": "vc7defb5eba96/img/chars/ayou_proud.webp",
-      "surprised": "vc7defb5eba96/img/chars/ayou_surprised.webp"
+      "normal": "v0eea951ec0ec/img/chars/ayou_normal.webp",
+      "frown": "v0eea951ec0ec/img/chars/ayou_frown.webp",
+      "proud": "v0eea951ec0ec/img/chars/ayou_proud.webp",
+      "surprised": "v0eea951ec0ec/img/chars/ayou_surprised.webp"
     },
     "lines": {
       "open": "又赶图？嘴会编，日子的痕迹不会。",
@@ -414,7 +763,12 @@
         "watch": "抓到一个！早签退离司了，哪在赶图？",
         "tablet": "六点半就打车走了，根本没留公司。",
         "speaker": "实锤！本人指纹开锁，她人在302呢。"
-      }
+      },
+      "chatter": [
+        "咱是来查行踪，不是参观新房的！",
+        "日子挺有烟火气，可她今晚在哪呢？",
+        "别光看小日常啦，专心找今晚铁证！"
+      ]
     },
     "expressions": {
       "open": "normal",
@@ -444,14 +798,7 @@
     ],
     "speechMs": 2500,
     "stars": [
-      [
-        180,
-        0
-      ],
-      [
-        360,
-        1
-      ]
+      [480, 0], [900, 1]
     ],
     "sweep": false,
     "gestureHint": true
@@ -463,9 +810,9 @@
   "reaction": {
     "name": "贺铭",
     "faces": {
-      "calm": "vc7defb5eba96/img/chars/heming_calm.webp",
-      "worried": "vc7defb5eba96/img/chars/heming_worried.webp",
-      "shocked": "vc7defb5eba96/img/chars/heming_shocked.webp"
+      "calm": "v0eea951ec0ec/img/chars/heming_calm.webp",
+      "worried": "v0eea951ec0ec/img/chars/heming_worried.webp",
+      "shocked": "v0eea951ec0ec/img/chars/heming_shocked.webp"
     },
     "rightByItem": {
       "watch": "五点多就离司了？会不会……她是去附近咖啡馆画图，怕我催才说在公司？",
@@ -543,5 +890,10 @@
     }
   ],
   "failureText": "证物袋用完了。",
-  "scriptSha256": "f693bc26b775ceb203d1137ef2492f0c33f474f484204e20ce0ab923246ab3b3"
+  "scriptSha256": "f693bc26b775ceb203d1137ef2492f0c33f474f484204e20ce0ab923246ab3b3",
+  "contentVersion": "E Carbon冻结96%",
+  "camera": {
+    "pitchDegrees": 30,
+    "view": "three-quarter"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "id": "L2",
   "title": "第2关 · 她的工作台",
-  "background": "vc7defb5eba96/img/home/L2_A.webp",
+  "background": "v0eea951ec0ec/img/home/E/L2_A.webp",
   "size": [
     1920,
     1080
@@ -12,151 +12,319 @@
       1080
     ],
     "A": {
-      "contract": [
-        948,
-        682,
-        139,
-        107
+      "dated_sketchbook_row": [
+        167,
+        30,
+        260,
+        138
+      ],
+      "picturebook": [
+        185,
+        244,
+        134,
+        150
+      ],
+      "mint_tin_box": [
+        338,
+        315,
+        90,
+        90
+      ],
+      "home_soup_cookbook": [
+        196,
+        450,
+        210,
+        128
+      ],
+      "plaster_hand_model": [
+        62,
+        551,
+        91,
+        220
+      ],
+      "sketchbook": [
+        263,
+        719,
+        220,
+        100
       ],
       "power_bill": [
-        205,
-        673,
-        116,
+        268,
+        711,
+        175,
+        150
+      ],
+      "paintbox": [
+        569,
+        748,
+        163,
+        156
+      ],
+      "sketch_card": [
+        546,
+        267,
+        140,
+        210
+      ],
+      "ctrl_s_sticky_note": [
+        899,
+        213,
+        77,
+        66
+      ],
+      "monitor_stand_drawer": [
+        935,
+        426,
+        110,
         60
       ],
-      "broadband": [
-        1461,
-        383,
-        101,
+      "wireless_keyboard": [
+        726,
+        470,
+        178,
+        58
+      ],
+      "namecard": [
+        782,
+        475,
+        130,
+        85
+      ],
+      "ergonomic_wrist_pad": [
+        1080,
+        505,
+        85,
+        45
+      ],
+      "brush_washer_mug_pair": [
+        1180,
+        430,
+        146,
         110
       ],
       "folder": [
-        1155,
-        499,
-        96,
-        177
-      ],
-      "paintbox": [
-        12,
-        938,
-        203,
-        76
-      ],
-      "namecard": [
-        868,
-        660,
-        45,
-        44
-      ],
-      "picturebook": [
-        259,
-        391,
-        87,
+        1235,
+        283,
+        100,
         125
       ],
-      "receipt": [
-        1585,
-        794,
-        68,
-        50
-      ],
-      "sketch_card": [
-        551,
-        454,
-        110,
-        128
-      ],
       "main_drawer": [
-        883,
-        744,
-        79,
-        52
+        940,
+        575,
+        100,
+        60
       ],
-      "sketchbook": [
-        182,
-        665,
-        161,
-        44
+      "chair_knitted_shawl": [
+        1260,
+        570,
+        170,
+        246
+      ],
+      "client_revision_memo": [
+        1364,
+        32,
+        108,
+        95
       ],
       "colorcard": [
-        1447,
-        360,
-        134,
-        156
+        1484,
+        264,
+        241,
+        151
+      ],
+      "broadband": [
+        1498,
+        278,
+        210,
+        152
+      ],
+      "dried_ginkgo_leaves": [
+        1454,
+        434,
+        148,
+        104
+      ],
+      "waist_heat_patches": [
+        1610,
+        530,
+        153,
+        66
+      ],
+      "side_desk_drawer": [
+        1490,
+        609,
+        110,
+        80
+      ],
+      "receipt": [
+        1557,
+        731,
+        75,
+        86
+      ],
+      "friend_studio_parcel": [
+        1695,
+        825,
+        210,
+        130
       ]
     },
     "B": {
-      "contract": [
-        947,
-        696,
-        146,
-        113
+      "dated_sketchbook_row": [
+        167,
+        30,
+        260,
+        138
+      ],
+      "picturebook": [
+        185,
+        244,
+        134,
+        150
+      ],
+      "mint_tin_box": [
+        338,
+        315,
+        90,
+        90
+      ],
+      "home_soup_cookbook": [
+        196,
+        450,
+        210,
+        128
+      ],
+      "plaster_hand_model": [
+        62,
+        551,
+        91,
+        220
+      ],
+      "sketchbook": [
+        263,
+        719,
+        220,
+        100
       ],
       "power_bill": [
-        205,
-        673,
-        116,
+        268,
+        711,
+        175,
+        150
+      ],
+      "paintbox": [
+        569,
+        748,
+        163,
+        156
+      ],
+      "sketch_card": [
+        546,
+        267,
+        140,
+        210
+      ],
+      "ctrl_s_sticky_note": [
+        899,
+        213,
+        77,
+        66
+      ],
+      "monitor_stand_drawer": [
+        935,
+        426,
+        110,
         60
       ],
-      "broadband": [
-        1461,
-        383,
-        101,
+      "wireless_keyboard": [
+        726,
+        470,
+        178,
+        58
+      ],
+      "namecard": [
+        782,
+        475,
+        130,
+        85
+      ],
+      "ergonomic_wrist_pad": [
+        1080,
+        505,
+        85,
+        45
+      ],
+      "brush_washer_mug_pair": [
+        1180,
+        430,
+        146,
         110
       ],
       "folder": [
-        1116,
-        499,
-        134,
-        182
-      ],
-      "paintbox": [
-        12,
-        862,
-        203,
-        147
-      ],
-      "namecard": [
-        868,
-        660,
-        45,
-        44
-      ],
-      "picturebook": [
-        259,
-        391,
-        87,
+        1235,
+        283,
+        100,
         125
       ],
-      "receipt": [
-        1585,
-        794,
-        68,
-        50
-      ],
-      "sketch_card": [
-        551,
-        454,
-        110,
-        128
-      ],
       "main_drawer": [
-        878,
-        762,
-        84,
-        55
+        940,
+        575,
+        100,
+        60
       ],
-      "sketchbook": [
-        333,
-        663,
-        153,
-        44
+      "chair_knitted_shawl": [
+        1260,
+        570,
+        170,
+        246
+      ],
+      "client_revision_memo": [
+        1364,
+        32,
+        108,
+        95
       ],
       "colorcard": [
-        1333,
-        200,
-        134,
-        157
+        1484,
+        264,
+        241,
+        151
+      ],
+      "broadband": [
+        1498,
+        278,
+        210,
+        152
+      ],
+      "dried_ginkgo_leaves": [
+        1454,
+        434,
+        148,
+        104
+      ],
+      "waist_heat_patches": [
+        1610,
+        530,
+        153,
+        66
+      ],
+      "side_desk_drawer": [
+        1490,
+        609,
+        110,
+        80
+      ],
+      "receipt": [
+        1557,
+        731,
+        75,
+        86
+      ],
+      "friend_studio_parcel": [
+        1695,
+        825,
+        210,
+        130
       ]
     }
   },
@@ -166,103 +334,74 @@
       1080
     ],
     "items": {
-      "folder": {
-        "x": 1090,
-        "y": 473,
-        "w": 187,
-        "h": 234,
-        "src": "vc7defb5eba96/img/home/layer_folder.webp",
-        "evidence": "folder",
+      "sketchbook": {
+        "x": 170,
+        "y": 560,
+        "w": 400,
+        "h": 400,
+        "src": "v0eea951ec0ec/img/home/E/layer_sketchbook.webp",
+        "evidence": "power_bill",
         "z": 1
       },
-      "paintbox": {
-        "x": 0,
-        "y": 644,
-        "w": 255,
-        "h": 393,
-        "src": "vc7defb5eba96/img/home/layer_paintbox.webp",
-        "evidence": "paintbox",
+      "wireless_keyboard": {
+        "x": 660,
+        "y": 330,
+        "w": 400,
+        "h": 400,
+        "src": "v0eea951ec0ec/img/home/E/layer_wireless_keyboard.webp",
+        "evidence": "namecard",
         "z": 2
       },
-      "main_drawer": {
-        "x": 846,
-        "y": 670,
-        "w": 350,
-        "h": 177,
-        "src": "vc7defb5eba96/img/home/layer_main_drawer.webp",
-        "evidence": "contract",
-        "z": 3
-      },
-      "sketchbook": {
-        "x": 159,
-        "y": 639,
-        "w": 352,
-        "h": 94,
-        "src": "vc7defb5eba96/img/home/layer_sketchbook.webp",
-        "evidence": "power_bill",
-        "z": 4
-      },
       "colorcard": {
-        "x": 1308,
-        "y": 175,
-        "w": 298,
-        "h": 366,
-        "src": "vc7defb5eba96/img/home/layer_colorcard.webp",
+        "x": 1430,
+        "y": 160,
+        "w": 400,
+        "h": 400,
+        "src": "v0eea951ec0ec/img/home/E/layer_colorcard.webp",
         "evidence": "broadband",
-        "z": 5
+        "z": 3
       }
     }
   },
   "items": {
-    "contract": {
-      "t": "个人住宅房屋租赁合同",
-      "type": "evidence",
-      "img": "vc7defb5eba96/img/home/zoom_contract.webp",
-      "key": "contract",
-      "title": "个人住宅房屋租赁合同",
-      "slotLabel": "租房合同",
-      "d": "《个人住宅房屋租赁合同》：出租房屋地址为「梧桐里小区 3 栋 302 室」，出租人：周淑芬，承租人：林晚（本人身份证签署，无任何公司公章）。四年前 3 月首次签约，本期为续租合同，租期自去年 9 月至明年 8 月（当前仍在租期内），租金由林晚个人储蓄卡按月自动划扣，房屋用途注明「个人居住兼画室」。",
-      "ayouRight": "抓到了！个人租房合同，哪是会议室？",
-      "ownerRight": "她自己签的个人住宅合同？好几年前就租下了……为什么骗我说是公司会议室？",
-      "thumbnail": "vc7defb5eba96/img/home/thumb_contract.webp"
+    "sketchbook": {
+      "t": "牛皮纸速写本",
+      "type": "cover",
+      "unlocks": [
+        "power_bill"
+      ],
+      "key": "sketchbook",
+      "title": "牛皮纸速写本"
     },
     "power_bill": {
       "t": "302 的电费单",
       "type": "evidence",
-      "img": "vc7defb5eba96/img/home/zoom_power_bill.webp",
+      "img": "v0eea951ec0ec/img/home/E/zoom_power_bill.webp",
       "key": "power_bill",
       "title": "302 的电费单",
       "slotLabel": "电费单",
       "d": "市供电局《居民生活用电缴费单（上月账单）》：用电地址「梧桐里小区 3 栋 302 室」，户名：周*芬；自动代扣账户：林晚，用电性质为「居民住宅」（非商业办公楼）。上月实际用电 186 度，已于本月 5 日从林晚个人账户扣缴结清。",
       "ayouRight": "302电费绑她卡代扣，上月还在交。",
       "ownerRight": "上个月快两百度电，前几天刚交清……她一直自己在维持那个地方。",
-      "thumbnail": "vc7defb5eba96/img/home/thumb_power_bill.webp"
+      "thumbnail": "v0eea951ec0ec/img/home/E/thumb_power_bill.webp"
     },
-    "broadband": {
-      "t": "家庭宽带续费工单",
-      "type": "evidence",
-      "img": "vc7defb5eba96/img/home/zoom_broadband.webp",
-      "key": "broadband",
-      "title": "家庭宽带续费工单",
-      "slotLabel": "宽带单",
-      "d": "电信《家庭宽带移机与包年续费工单》：安装地址「梧桐里小区 3 栋 302 室」，开户人及现场签收联系人：林晚。续费办理日期为上个月 20 日（两人搬来同居后仍刚续缴了新一年包年费用），当前宽带状态为「个人家庭住宅·正常在网」。",
-      "ayouRight": "家庭宽带刚续包年，302就是她租的！",
-      "ownerRight": "跟我搬到一起之后，她还给 302 续了一整年宽带……那间屋里到底藏着什么？",
-      "thumbnail": "vc7defb5eba96/img/home/thumb_broadband.webp"
-    },
-    "folder": {
-      "t": "蓝色商务文件夹",
+    "picturebook": {
+      "t": "《小熊的阁楼》样书",
       "type": "decoy",
-      "interaction": "openable",
-      "unlocks": [
-        "folder"
-      ],
-      "img": "vc7defb5eba96/img/home/zoom_folder_open.webp",
-      "key": "folder",
-      "title": "蓝色商务文件夹",
-      "closedImg": "vc7defb5eba96/img/home/zoom_folder_closed.webp",
-      "d": "文件夹里是林晚与「漫星文化传媒」签署的正式劳动合同及近期商业插画排期单，办公地点为漫星大厦 11 楼。属于她正常在职的公司文件，未提及任何校外房产。",
-      "wrong": "这是她跟漫星签的工作合同，她确实在那儿上班，我接送过她好几次。"
+      "img": "v0eea951ec0ec/img/home/E/zoom_picturebook.webp",
+      "key": "picturebook",
+      "title": "《小熊的阁楼》样书",
+      "d": "一本装帧温馨的低幼儿童绘本，内页夹着一张卡通贴纸；翻开版权页印着「插画作者：林晚 · 童趣出版社去年 6 月第 1 版，作者留存样书」。这是林晚本职出版的插画样书，贴纸是随书赠品，与画室是不是公司会议室无关。",
+      "wrong": "《小熊的阁楼》是她去年画的童书，出版时她还高兴地送了我一本呢。"
+    },
+    "sketch_card": {
+      "t": "老城区钢笔速写卡",
+      "type": "decoy",
+      "img": "v0eea951ec0ec/img/home/E/zoom_sketch_card.webp",
+      "key": "sketch_card",
+      "title": "老城区钢笔速写卡",
+      "d": "一张明信片大小的钢笔风景速写，画着老式红砖居民楼和梧桐树，右下角印着铅字「市美术馆 · 城市老街写生展临摹纪念卡（No.09）」及展览章。这只是美术馆公开发放的写生临摹卡，没有具体门牌，不能证明她在老小区租了房。",
+      "wrong": "这张是美术馆写生展发的临摹卡，上周末还是我陪她一起去逛展拿的。"
     },
     "paintbox": {
       "t": "颜料工具箱",
@@ -271,69 +410,212 @@
       "unlocks": [
         "paintbox"
       ],
-      "img": "vc7defb5eba96/img/home/zoom_paintbox_open.webp",
+      "img": "v0eea951ec0ec/img/home/E/zoom_paintbox.webp",
       "key": "paintbox",
       "title": "颜料工具箱",
-      "closedImg": "vc7defb5eba96/img/home/zoom_paintbox_closed.webp",
       "d": "工具箱里整齐码放着丙烯颜料管、木质调色盘、洗笔桶和几支猪鬃画笔。全是普通的手绘耗材，没有任何地址标签或消费单据。",
       "wrong": "都是她平时画画用的丙烯颜料，家里不通气她才很少在这儿开盖。"
+    },
+    "mint_tin_box": {
+      "key": "mint_tin_box",
+      "t": "复古薄荷糖小铁盒",
+      "title": "复古薄荷糖小铁盒",
+      "type": "openable",
+      "container": {
+        "img": "v0eea951ec0ec/img/home/E/container_mint_tin_box.webp",
+        "size": [
+          900,
+          1200
+        ],
+        "hotspots": {
+          "pocket_watercolor_tin": [
+            150,
+            330,
+            600,
+            560
+          ]
+        }
+      }
+    },
+    "pocket_watercolor_tin": {
+      "key": "pocket_watercolor_tin",
+      "t": "自制随身固体水彩盘",
+      "title": "自制随身固体水彩盘",
+      "type": "plain",
+      "d": "薄荷糖盒改成了随身水彩盘，配色很讲究。",
+      "parent": "mint_tin_box",
+      "voice": "narrator"
+    },
+    "home_soup_cookbook": {
+      "key": "home_soup_cookbook",
+      "t": "折角的《四季清淡汤羹图鉴》",
+      "title": "折角的《四季清淡汤羹图鉴》",
+      "type": "plain",
+      "d": "清淡汤羹图鉴，炖蛋那页夹着试色纸。",
+      "voice": "narrator"
+    },
+    "dated_sketchbook_row": {
+      "key": "dated_sketchbook_row",
+      "t": "按季节标号的旧速写本",
+      "title": "按季节标号的旧速写本",
+      "type": "plain",
+      "d": "书脊标着春与秋，攒满了她这些年的笔头。",
+      "voice": "narrator"
+    },
+    "plaster_hand_model": {
+      "key": "plaster_hand_model",
+      "t": "比耶手势的关节木手模",
+      "title": "比耶手势的关节木手模",
+      "type": "plain",
+      "d": "关节木手被掰成比耶，画累了拿它解闷吧。",
+      "voice": "ayou"
+    },
+    "main_drawer": {
+      "t": "木质主抽屉",
+      "type": "openable",
+      "key": "main_drawer",
+      "title": "木质主抽屉",
+      "container": {
+        "img": "v0eea951ec0ec/img/home/E/container_main_drawer.webp",
+        "size": [
+          900,
+          1200
+        ],
+        "hotspots": {
+          "contract": [
+            150,
+            330,
+            600,
+            560
+          ]
+        }
+      }
+    },
+    "contract": {
+      "t": "个人住宅房屋租赁合同",
+      "type": "evidence",
+      "img": "v0eea951ec0ec/img/home/E/zoom_contract.webp",
+      "key": "contract",
+      "title": "个人住宅房屋租赁合同",
+      "slotLabel": "租房合同",
+      "d": "《个人住宅房屋租赁合同》：出租房屋地址为「梧桐里小区 3 栋 302 室」，出租人：周淑芬，承租人：林晚（本人身份证签署，无任何公司公章）。四年前 3 月首次签约，本期为续租合同，租期自去年 9 月至明年 8 月（当前仍在租期内），租金由林晚个人储蓄卡按月自动划扣，房屋用途注明「个人居住兼画室」。",
+      "ayouRight": "抓到了！个人租房合同，哪是会议室？",
+      "ownerRight": "她自己签的个人住宅合同？好几年前就租下了……为什么骗我说是公司会议室？",
+      "thumbnail": "v0eea951ec0ec/img/home/E/thumb_contract.webp",
+      "parent": "main_drawer"
+    },
+    "wireless_keyboard": {
+      "key": "wireless_keyboard",
+      "t": "无线机械键盘",
+      "title": "无线机械键盘",
+      "type": "cover"
     },
     "namecard": {
       "t": "印刷厂业务经理名片",
       "type": "decoy",
-      "img": "vc7defb5eba96/img/home/zoom_namecard.webp",
+      "img": "v0eea951ec0ec/img/home/E/zoom_namecard.webp",
       "key": "namecard",
       "title": "印刷厂业务经理名片",
       "d": "名片正面印着「宏达彩色印刷厂 · 业务经理 赵建国」及手机号，背面用圆珠笔写着「周三前确认绘本打样色差、交印稿」。这是对接画册印刷的工厂业务员名片，属正常公务联系，不能证明她在外面另外租了房。",
       "wrong": "赵经理我见过一回，是给她们出版社印画册的老师傅，纯工作联系。"
     },
-    "picturebook": {
-      "t": "《小熊的阁楼》样书",
+    "folder": {
+      "t": "蓝色商务文件夹",
       "type": "decoy",
-      "img": "vc7defb5eba96/img/home/zoom_picturebook.webp",
-      "key": "picturebook",
-      "title": "《小熊的阁楼》样书",
-      "d": "一本装帧温馨的低幼儿童绘本，内页夹着一张卡通贴纸；翻开版权页印着「插画作者：林晚 · 童趣出版社去年 6 月第 1 版，作者留存样书」。这是林晚本职出版的插画样书，贴纸是随书赠品，与画室是不是公司会议室无关。",
-      "wrong": "《小熊的阁楼》是她去年画的童书，出版时她还高兴地送了我一本呢。"
+      "interaction": "openable",
+      "unlocks": [
+        "folder"
+      ],
+      "img": "v0eea951ec0ec/img/home/E/zoom_folder.webp",
+      "key": "folder",
+      "title": "蓝色商务文件夹",
+      "d": "文件夹里是林晚与「漫星文化传媒」签署的正式劳动合同及近期商业插画排期单，办公地点为漫星大厦 11 楼。属于她正常在职的公司文件，未提及任何校外房产。",
+      "wrong": "这是她跟漫星签的工作合同，她确实在那儿上班，我接送过她好几次。"
     },
-    "receipt": {
-      "t": "共享静音舱小票",
-      "type": "decoy",
-      "img": "vc7defb5eba96/img/home/zoom_receipt.webp",
-      "key": "receipt",
-      "title": "共享静音舱小票",
-      "d": "漫星大厦一楼咖啡馆「单人共享静音会议舱」的计时小票，日期为上月 8 日（周二）14:00–16:00，背面林晚手写备注：「11楼电钻装修太吵，下楼开线上改稿会，找行政报销」。这只是公司装修时在楼下临时开两小时会的报销单，不是在外长租画室。",
-      "wrong": "上个月她们楼层装修，她去楼下静音舱开了两小时会，回来还跟我提过。"
-    },
-    "sketch_card": {
-      "t": "老城区钢笔速写卡",
-      "type": "decoy",
-      "img": "vc7defb5eba96/img/home/zoom_sketch_card.webp",
-      "key": "sketch_card",
-      "title": "老城区钢笔速写卡",
-      "d": "一张明信片大小的钢笔风景速写，画着老式红砖居民楼和梧桐树，右下角印着铅字「市美术馆 · 城市老街写生展临摹纪念卡（No.09）」及展览章。这只是美术馆公开发放的写生临摹卡，没有具体门牌，不能证明她在老小区租了房。",
-      "wrong": "这张是美术馆写生展发的临摹卡，上周末还是我陪她一起去逛展拿的。"
-    },
-    "main_drawer": {
-      "t": "木质主抽屉",
+    "monitor_stand_drawer": {
+      "key": "monitor_stand_drawer",
+      "t": "屏幕增高架窄抽屉",
+      "title": "屏幕增高架窄抽屉",
       "type": "openable",
-      "unlocks": [
-        "contract"
-      ],
-      "img": "vc7defb5eba96/img/home/zoom_main_drawer_open.webp",
-      "key": "main_drawer",
-      "title": "木质主抽屉",
-      "closedImg": "vc7defb5eba96/img/home/zoom_main_drawer_closed.webp"
+      "container": {
+        "img": "v0eea951ec0ec/img/home/E/container_monitor_stand_drawer.webp",
+        "size": [
+          900,
+          1200
+        ],
+        "hotspots": {
+          "frosted_ziplock_bag": [
+            150,
+            330,
+            600,
+            560
+          ]
+        }
+      }
     },
-    "sketchbook": {
-      "t": "牛皮纸速写本",
-      "type": "cover",
-      "unlocks": [
-        "power_bill"
-      ],
-      "img": "vc7defb5eba96/img/home/zoom_sketchbook.webp",
-      "key": "sketchbook",
-      "title": "牛皮纸速写本"
+    "frosted_ziplock_bag": {
+      "key": "frosted_ziplock_bag",
+      "t": "贴便签的磨砂封口袋",
+      "title": "贴便签的磨砂封口袋",
+      "type": "openable",
+      "parent": "monitor_stand_drawer",
+      "container": {
+        "img": "v0eea951ec0ec/img/home/E/container_frosted_ziplock_bag.webp",
+        "size": [
+          900,
+          1200
+        ],
+        "hotspots": {
+          "tagged_brass_key": [
+            150,
+            330,
+            600,
+            560
+          ]
+        }
+      }
+    },
+    "tagged_brass_key": {
+      "key": "tagged_brass_key",
+      "t": "挂「1105」牌的小铜钥匙",
+      "title": "挂「1105」牌的小铜钥匙",
+      "type": "decoy",
+      "d": "一把小号铜钥匙，蓝色塑料牌上手写「1105 · 备用」，乍看像门牌号；翻面贴着机打资产签：「漫星大厦 11 楼 · 1105 号画材样品柜（保管人：视觉组长 许佳）」，封口袋上的便利贴写着「周四早还佳姐」。这是公司样品柜的备用钥匙，有资产签和借还记录，不是在外面租房的钥匙。",
+      "wrong": "这是她们组长许佳管的样品柜钥匙，她提过借来取纸样。",
+      "parent": "frosted_ziplock_bag",
+      "img": "v0eea951ec0ec/img/home/E/zoom_tagged_brass_key.webp"
+    },
+    "ctrl_s_sticky_note": {
+      "key": "ctrl_s_sticky_note",
+      "t": "数位屏边框保存贴纸",
+      "title": "数位屏边框保存贴纸",
+      "type": "plain",
+      "d": "贴着「随手保存保命」，画师被崩怕了吧。",
+      "voice": "ayou"
+    },
+    "brush_washer_mug_pair": {
+      "key": "brush_washer_mug_pair",
+      "t": "贴警告条的洗笔杯与水杯",
+      "title": "贴警告条的洗笔杯与水杯",
+      "type": "plain",
+      "d": "水杯贴着「别喝洗笔水」，看来真喝错过。",
+      "voice": "ayou"
+    },
+    "ergonomic_wrist_pad": {
+      "key": "ergonomic_wrist_pad",
+      "t": "磨出浅印的护腕垫与画笔",
+      "title": "磨出浅印的护腕垫与画笔",
+      "type": "plain",
+      "d": "护腕垫磨出了浅印，笔握处缠着防滑胶布。",
+      "voice": "narrator"
+    },
+    "chair_knitted_shawl": {
+      "key": "chair_knitted_shawl",
+      "t": "椅背搭着的粗针披巾",
+      "title": "椅背搭着的粗针披巾",
+      "type": "plain",
+      "d": "深夜赶稿披的旧针织巾，洗得柔软没香精。",
+      "voice": "narrator"
     },
     "colorcard": {
       "t": "水彩风景色卡",
@@ -341,9 +623,115 @@
       "unlocks": [
         "broadband"
       ],
-      "img": "vc7defb5eba96/img/home/zoom_colorcard.webp",
       "key": "colorcard",
       "title": "水彩风景色卡"
+    },
+    "broadband": {
+      "t": "家庭宽带续费工单",
+      "type": "evidence",
+      "img": "v0eea951ec0ec/img/home/E/zoom_broadband.webp",
+      "key": "broadband",
+      "title": "家庭宽带续费工单",
+      "slotLabel": "宽带单",
+      "d": "电信《家庭宽带移机与包年续费工单》：安装地址「梧桐里小区 3 栋 302 室」，开户人及现场签收联系人：林晚。续费办理日期为上个月 20 日（两人搬来同居后仍刚续缴了新一年包年费用），当前宽带状态为「个人家庭住宅·正常在网」。",
+      "ayouRight": "家庭宽带刚续包年，302就是她租的！",
+      "ownerRight": "跟我搬到一起之后，她还给 302 续了一整年宽带……那间屋里到底藏着什么？",
+      "thumbnail": "v0eea951ec0ec/img/home/E/thumb_broadband.webp"
+    },
+    "receipt": {
+      "t": "共享静音舱小票",
+      "type": "decoy",
+      "img": "v0eea951ec0ec/img/home/E/zoom_receipt.webp",
+      "key": "receipt",
+      "title": "共享静音舱小票",
+      "d": "漫星大厦一楼咖啡馆「单人共享静音会议舱」的计时小票，日期为上月 8 日（周二）14:00–16:00，背面林晚手写备注：「11楼电钻装修太吵，下楼开线上改稿会，找行政报销」。这只是公司装修时在楼下临时开两小时会的报销单，不是在外长租画室。",
+      "wrong": "上个月她们楼层装修，她去楼下静音舱开了两小时会，回来还跟我提过。"
+    },
+    "side_desk_drawer": {
+      "key": "side_desk_drawer",
+      "t": "手绘辅桌单层抽屉",
+      "title": "手绘辅桌单层抽屉",
+      "type": "openable",
+      "container": {
+        "img": "v0eea951ec0ec/img/home/E/container_side_desk_drawer.webp",
+        "size": [
+          900,
+          1200
+        ],
+        "hotspots": {
+          "kraft_accordion_bag": [
+            150,
+            330,
+            600,
+            560
+          ]
+        }
+      }
+    },
+    "kraft_accordion_bag": {
+      "key": "kraft_accordion_bag",
+      "t": "牛皮纸风琴票据袋",
+      "title": "牛皮纸风琴票据袋",
+      "type": "openable",
+      "parent": "side_desk_drawer",
+      "container": {
+        "img": "v0eea951ec0ec/img/home/E/container_kraft_accordion_bag.webp",
+        "size": [
+          900,
+          1200
+        ],
+        "hotspots": {
+          "self_storage_receipt": [
+            150,
+            330,
+            600,
+            560
+          ]
+        }
+      }
+    },
+    "self_storage_receipt": {
+      "key": "self_storage_receipt",
+      "t": "「迷你自助仓」租用回执单",
+      "title": "「迷你自助仓」租用回执单",
+      "type": "decoy",
+      "d": "抬头印着「城东迷你自助仓 · 个人空间租赁回执（承租人：林晚）」，第一眼极像在外租画室的合同；但细看规格栏注明「1.2m³ 恒温储物铁柜（仅存画框纸品，严禁人员入内停留）」，状态栏盖着「上月搬家当日已退柜结清」。这只是同居搬家前临时存放旧画稿的 1 立方米储物铁柜，无法住人作画且早已退租，不能证明她现在外租了画室。",
+      "wrong": "那是她搬过来之前存旧画框的一平米储物柜，上个月搬家那天还是我开车陪她去退掉清空的。",
+      "parent": "kraft_accordion_bag",
+      "img": "v0eea951ec0ec/img/home/E/zoom_self_storage_receipt.webp"
+    },
+    "friend_studio_parcel": {
+      "key": "friend_studio_parcel",
+      "t": "印着陌生公寓地址的快递盒",
+      "title": "印着陌生公寓地址的快递盒",
+      "type": "decoy",
+      "d": "一只扁平的水彩纸快递盒，面单收件人「陈露」，地址「青年路 88 号创客公寓 B 座 604」，乍看像林晚在外的住处；盒面贴着一张手写便条：「品牌寄样，分你一盒——露」。这是好友陈露收到寄样后转送给她的，地址是陈露的工作室，不能证明林晚在外面租了房。",
+      "wrong": "陈露是她大学室友，自己开了间工作室，这盒纸是上周聚餐时给她的。",
+      "img": "v0eea951ec0ec/img/home/E/zoom_friend_studio_parcel.webp"
+    },
+    "client_revision_memo": {
+      "key": "client_revision_memo",
+      "t": "软木板上的改稿便签",
+      "title": "软木板上的改稿便签",
+      "type": "plain",
+      "d": "「打死不改第七版」，纯正的乙方血泪史。",
+      "voice": "ayou"
+    },
+    "dried_ginkgo_leaves": {
+      "key": "dried_ginkgo_leaves",
+      "t": "标色号的银杏叶与松果",
+      "title": "标色号的银杏叶与松果",
+      "type": "plain",
+      "d": "捡来的秋叶标了色号，大自然是免费色卡。",
+      "voice": "narrator"
+    },
+    "waist_heat_patches": {
+      "key": "waist_heat_patches",
+      "t": "贴叮嘱签的护腰发热贴",
+      "title": "贴叮嘱签的护腰发热贴",
+      "type": "plain",
+      "d": "她给贺铭囤的护腰贴，写着热敷时长。",
+      "voice": "narrator"
     }
   },
   "reveals": {
@@ -355,10 +743,6 @@
       "evidence": "paintbox",
       "text": "打开颜料工具箱"
     },
-    "main_drawer": {
-      "evidence": "contract",
-      "text": "拉开木质主抽屉"
-    },
     "sketchbook": {
       "evidence": "power_bill",
       "text": "挪开牛皮纸速写本"
@@ -366,6 +750,10 @@
     "colorcard": {
       "evidence": "broadband",
       "text": "挪开水彩风景色卡"
+    },
+    "wireless_keyboard": {
+      "evidence": "namecard",
+      "text": "抬起无线机械键盘"
     }
   },
   "claim": {
@@ -383,9 +771,9 @@
   "owner": {
     "name": "贺铭",
     "faces": {
-      "calm": "vc7defb5eba96/img/chars/heming_calm.webp",
-      "worried": "vc7defb5eba96/img/chars/heming_worried.webp",
-      "shocked": "vc7defb5eba96/img/chars/heming_shocked.webp"
+      "calm": "v0eea951ec0ec/img/chars/heming_calm.webp",
+      "worried": "v0eea951ec0ec/img/chars/heming_worried.webp",
+      "shocked": "v0eea951ec0ec/img/chars/heming_shocked.webp"
     },
     "rightByItem": {
       "contract": "她自己签的个人住宅合同？好几年前就租下了……为什么骗我说是公司会议室？",
@@ -397,10 +785,10 @@
   "ayou": {
     "name": "阿柚",
     "faces": {
-      "normal": "vc7defb5eba96/img/chars/ayou_normal.webp",
-      "frown": "vc7defb5eba96/img/chars/ayou_frown.webp",
-      "proud": "vc7defb5eba96/img/chars/ayou_proud.webp",
-      "surprised": "vc7defb5eba96/img/chars/ayou_surprised.webp"
+      "normal": "v0eea951ec0ec/img/chars/ayou_normal.webp",
+      "frown": "v0eea951ec0ec/img/chars/ayou_frown.webp",
+      "proud": "v0eea951ec0ec/img/chars/ayou_proud.webp",
+      "surprised": "v0eea951ec0ec/img/chars/ayou_surprised.webp"
     },
     "lines": {
       "open": "公司会议室？搭档，翻翻单据就清楚。",
@@ -415,7 +803,12 @@
         "contract": "抓到了！个人租房合同，哪是会议室？",
         "power_bill": "302电费绑她卡代扣，上月还在交。",
         "broadband": "家庭宽带刚续包年，302就是她租的！"
-      }
+      },
+      "chatter": [
+        "搭档，再逛下去咱俩都要学画画了。",
+        "画具挺全乎，可租房的尾巴藏哪了？",
+        "别被画稿迷了眼，专心翻合同账单！"
+      ]
     },
     "expressions": {
       "open": "normal",
@@ -445,14 +838,7 @@
     ],
     "speechMs": 2500,
     "stars": [
-      [
-        180,
-        0
-      ],
-      [
-        360,
-        1
-      ]
+      [480, 0], [900, 1]
     ],
     "sweep": false,
     "gestureHint": true
@@ -464,9 +850,9 @@
   "reaction": {
     "name": "贺铭",
     "faces": {
-      "calm": "vc7defb5eba96/img/chars/heming_calm.webp",
-      "worried": "vc7defb5eba96/img/chars/heming_worried.webp",
-      "shocked": "vc7defb5eba96/img/chars/heming_shocked.webp"
+      "calm": "v0eea951ec0ec/img/chars/heming_calm.webp",
+      "worried": "v0eea951ec0ec/img/chars/heming_worried.webp",
+      "shocked": "v0eea951ec0ec/img/chars/heming_shocked.webp"
     },
     "rightByItem": {
       "contract": "她自己签的个人住宅合同？好几年前就租下了……为什么骗我说是公司会议室？",
@@ -477,5 +863,10 @@
   },
   "tutorial": [],
   "failureText": "证物袋用完了。",
-  "scriptSha256": "f693bc26b775ceb203d1137ef2492f0c33f474f484204e20ce0ab923246ab3b3"
+  "scriptSha256": "f693bc26b775ceb203d1137ef2492f0c33f474f484204e20ce0ab923246ab3b3",
+  "contentVersion": "E Carbon冻结96%",
+  "camera": {
+    "pitchDegrees": 30,
+    "view": "three-quarter"
+  }
 }
