@@ -20,7 +20,7 @@ document.addEventListener('click',e=>{
 function tutorialConfig(){return LEVEL.tutorial?.[tutorialStep-1];}
 function tutorialActive(){return tutorialStep>0&&!!tutorialConfig()&&!ended;}
 function tutorialSelector(){const target=tutorialConfig()?.target||'';return target.startsWith('item:')?`[data-k="${target.slice(5)}"]`:uiTargets[target.replace('ui:','')]||'#view';}
-function tutorialAllowsItem(k){return !tutorialFeedback&&(!tutorialActive()||tutorialConfig().target==='item:'+k||tutorialConfig().target==='scene');}
+function tutorialAllowsItem(k){return !tutorialFeedback&&(!tutorialActive()||tutorialConfig().target==='item:'+k);}
 function tutorialAllowsUI(k){return !tutorialFeedback&&(!tutorialActive()||tutorialConfig().target==='ui:'+k||(tutorialConfig().target==='ui:choice'&&['identify','putdown'].includes(k)));}
 function beginTutorial(force){
  if(!LEVEL.tutorial?.length)return;
@@ -42,12 +42,14 @@ function highlightDescription(){
  let offset=0;for(const phrase of phrases){if(!phrase)continue;const i=text.indexOf(phrase,offset);if(i<0)continue;box.append(document.createTextNode(text.slice(offset,i)));const mark=document.createElement('mark');mark.textContent=phrase;box.append(mark);offset=i+phrase.length;}box.append(document.createTextNode(text.slice(offset)));
 }
 function showTutorial(){
- clearTimeout(tutorialTimer);document.querySelectorAll('.coach-shade,.coach-hole,#coachText,.coach-highlight').forEach(e=>e.remove());
+ clearTimeout(tutorialTimer);
+ if(tutorialActive()&&currentCard&&!tutorialConfig().target.startsWith('ui:')){$('look').classList.remove('on');currentCard=null;}document.querySelectorAll('.coach-shade,.coach-hole,#coachText,#coachSkip,.coach-highlight').forEach(e=>e.remove());
  $('wrap').classList.toggle('coaching-card',tutorialActive()&&!!currentCard);
  $('tutorial').classList.remove('on');if(!tutorialActive())return;
  const step=tutorialConfig(),target=step.target;
  if(target.startsWith('item:'))focusKey(target.slice(5));
  const text=document.createElement('div');text.id='coachText';text.textContent=step.text;
+ const skip=document.createElement('button');skip.id='coachSkip';skip.type='button';skip.textContent='跳过教程';skip.onclick=e=>{e.stopPropagation();skipTutorial();};$('wrap').append(skip);
  if(currentCard)$('look').querySelector('.card').prepend(text);else $('wrap').append(text);
  highlightDescription();
  for(let i=0;i<4;i++){const el=document.createElement('div');el.className='coach-shade';el.dataset.part=i;$('wrap').append(el);}
@@ -68,6 +70,10 @@ function positionTutorial(){
  document.querySelectorAll('.coach-highlight').forEach(h=>{const e=document.querySelector(h.dataset.target);if(e){const b=e.getBoundingClientRect();Object.assign(h.style,{left:b.left+'px',top:b.top+'px',width:b.width+'px',height:b.height+'px'});}});
  const txt=$('coachText');if(txt&&!currentCard){const th=txt.offsetHeight;txt.style.top=(y>th+45?Math.min(y-th-22,wr.height-th-20):Math.min(bottom+30,wr.height-th-85))+'px';}
 }
+function skipTutorial(){
+ if(!tutorialActive())return;clearTimeout(tutorialTimer);tutorialFeedback=null;
+ parent.storage.setItem(TUTORIAL_KEY,String(LEVEL.tutorial.length));tutorialStep=0;showTutorial();progress();saveState();
+}
 function finishTutorialChoice(choice,key){
  const step=tutorialConfig();if(step?.wait!=='choice')return;
  parent.storage.setItem(TUTORIAL_KEY,String(LEVEL.tutorial.length));tutorialStep=0;showTutorial();quiet();progress();
@@ -82,6 +88,7 @@ function scheduleTutorialRefund(){
  feedbackTimer=setTimeout(()=>{if(!tutorialFeedback)return;const q=tutorialFeedback;tutorialFeedback=null;bags++;renderBags();sayAyou(q.message,'frown');toast('练习补回 +1 袋',1800);progress();saveState();},Math.max(0,tutorialFeedback.deadline-Date.now()));
 }
 document.addEventListener('click',e=>{
+ if(e.target.closest&&e.target.closest('#coachSkip'))return;
  if(tutorialFeedback){e.preventDefault();e.stopImmediatePropagation();return;}
  if(!tutorialActive())return;const target=document.querySelector(tutorialSelector());
  if(tutorialConfig().wait==='auto'||!target?.contains(e.target)){e.preventDefault();e.stopImmediatePropagation();return;}
@@ -92,6 +99,7 @@ const coachStyle=document.createElement('style');coachStyle.textContent=`
 .coach-highlight{position:absolute;z-index:101;border:2px solid #ffd362;border-radius:6px;pointer-events:none}.coach-shade{position:absolute;background:#100b08b8;z-index:100;touch-action:none}
 .coach-hole{position:absolute;border:3px solid #ffd362;border-radius:12px;z-index:101;pointer-events:none;box-shadow:0 0 22px #f2c14e88}
 .coach-hole span{position:absolute;right:0;bottom:-32px;font-size:38px;filter:drop-shadow(0 2px 3px #000);animation:coachFinger 1s infinite}
+#coachSkip{position:absolute;z-index:104;left:50%;transform:translateX(-50%);bottom:18px;background:#000a;color:#fff;border:1px solid #fff8;border-radius:16px;padding:6px 12px;font-size:12px;pointer-events:auto}
 #coachText{position:absolute;z-index:102;left:16px;right:16px;background:#fff5df;color:#493328;border:2px solid #f2c14e;padding:12px;border-radius:12px;pointer-events:none;font-size:14px;line-height:1.5}
 @keyframes coachFinger{50%{transform:translateY(-8px)}}
 #coachText{font-size:13px;padding:9px 12px}
