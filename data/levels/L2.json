@@ -1,0 +1,481 @@
+{
+  "id": "L2",
+  "title": "第2关 · 她的工作台",
+  "background": "vc7defb5eba96/img/home/L2_A.webp",
+  "size": [
+    1920,
+    1080
+  ],
+  "hotspots": {
+    "size": [
+      1920,
+      1080
+    ],
+    "A": {
+      "contract": [
+        948,
+        682,
+        139,
+        107
+      ],
+      "power_bill": [
+        205,
+        673,
+        116,
+        60
+      ],
+      "broadband": [
+        1461,
+        383,
+        101,
+        110
+      ],
+      "folder": [
+        1155,
+        499,
+        96,
+        177
+      ],
+      "paintbox": [
+        12,
+        938,
+        203,
+        76
+      ],
+      "namecard": [
+        868,
+        660,
+        45,
+        44
+      ],
+      "picturebook": [
+        259,
+        391,
+        87,
+        125
+      ],
+      "receipt": [
+        1585,
+        794,
+        68,
+        50
+      ],
+      "sketch_card": [
+        551,
+        454,
+        110,
+        128
+      ],
+      "main_drawer": [
+        883,
+        744,
+        79,
+        52
+      ],
+      "sketchbook": [
+        182,
+        665,
+        161,
+        44
+      ],
+      "colorcard": [
+        1447,
+        360,
+        134,
+        156
+      ]
+    },
+    "B": {
+      "contract": [
+        947,
+        696,
+        146,
+        113
+      ],
+      "power_bill": [
+        205,
+        673,
+        116,
+        60
+      ],
+      "broadband": [
+        1461,
+        383,
+        101,
+        110
+      ],
+      "folder": [
+        1116,
+        499,
+        134,
+        182
+      ],
+      "paintbox": [
+        12,
+        862,
+        203,
+        147
+      ],
+      "namecard": [
+        868,
+        660,
+        45,
+        44
+      ],
+      "picturebook": [
+        259,
+        391,
+        87,
+        125
+      ],
+      "receipt": [
+        1585,
+        794,
+        68,
+        50
+      ],
+      "sketch_card": [
+        551,
+        454,
+        110,
+        128
+      ],
+      "main_drawer": [
+        878,
+        762,
+        84,
+        55
+      ],
+      "sketchbook": [
+        333,
+        663,
+        153,
+        44
+      ],
+      "colorcard": [
+        1333,
+        200,
+        134,
+        157
+      ]
+    }
+  },
+  "layers": {
+    "size": [
+      1920,
+      1080
+    ],
+    "items": {
+      "folder": {
+        "x": 1090,
+        "y": 473,
+        "w": 187,
+        "h": 234,
+        "src": "vc7defb5eba96/img/home/layer_folder.webp",
+        "evidence": "folder",
+        "z": 1
+      },
+      "paintbox": {
+        "x": 0,
+        "y": 644,
+        "w": 255,
+        "h": 393,
+        "src": "vc7defb5eba96/img/home/layer_paintbox.webp",
+        "evidence": "paintbox",
+        "z": 2
+      },
+      "main_drawer": {
+        "x": 846,
+        "y": 670,
+        "w": 350,
+        "h": 177,
+        "src": "vc7defb5eba96/img/home/layer_main_drawer.webp",
+        "evidence": "contract",
+        "z": 3
+      },
+      "sketchbook": {
+        "x": 159,
+        "y": 639,
+        "w": 352,
+        "h": 94,
+        "src": "vc7defb5eba96/img/home/layer_sketchbook.webp",
+        "evidence": "power_bill",
+        "z": 4
+      },
+      "colorcard": {
+        "x": 1308,
+        "y": 175,
+        "w": 298,
+        "h": 366,
+        "src": "vc7defb5eba96/img/home/layer_colorcard.webp",
+        "evidence": "broadband",
+        "z": 5
+      }
+    }
+  },
+  "items": {
+    "contract": {
+      "t": "个人住宅房屋租赁合同",
+      "type": "evidence",
+      "img": "vc7defb5eba96/img/home/zoom_contract.webp",
+      "key": "contract",
+      "title": "个人住宅房屋租赁合同",
+      "slotLabel": "租房合同",
+      "d": "《个人住宅房屋租赁合同》：出租房屋地址为「梧桐里小区 3 栋 302 室」，出租人：周淑芬，承租人：林晚（本人身份证签署，无任何公司公章）。四年前 3 月首次签约，本期为续租合同，租期自去年 9 月至明年 8 月（当前仍在租期内），租金由林晚个人储蓄卡按月自动划扣，房屋用途注明「个人居住兼画室」。",
+      "ayouRight": "抓到了！个人租房合同，哪是会议室？",
+      "ownerRight": "她自己签的个人住宅合同？好几年前就租下了……为什么骗我说是公司会议室？",
+      "thumbnail": "vc7defb5eba96/img/home/thumb_contract.webp"
+    },
+    "power_bill": {
+      "t": "302 的电费单",
+      "type": "evidence",
+      "img": "vc7defb5eba96/img/home/zoom_power_bill.webp",
+      "key": "power_bill",
+      "title": "302 的电费单",
+      "slotLabel": "电费单",
+      "d": "市供电局《居民生活用电缴费单（上月账单）》：用电地址「梧桐里小区 3 栋 302 室」，户名：周*芬；自动代扣账户：林晚，用电性质为「居民住宅」（非商业办公楼）。上月实际用电 186 度，已于本月 5 日从林晚个人账户扣缴结清。",
+      "ayouRight": "302电费绑她卡代扣，上月还在交。",
+      "ownerRight": "上个月快两百度电，前几天刚交清……她一直自己在维持那个地方。",
+      "thumbnail": "vc7defb5eba96/img/home/thumb_power_bill.webp"
+    },
+    "broadband": {
+      "t": "家庭宽带续费工单",
+      "type": "evidence",
+      "img": "vc7defb5eba96/img/home/zoom_broadband.webp",
+      "key": "broadband",
+      "title": "家庭宽带续费工单",
+      "slotLabel": "宽带单",
+      "d": "电信《家庭宽带移机与包年续费工单》：安装地址「梧桐里小区 3 栋 302 室」，开户人及现场签收联系人：林晚。续费办理日期为上个月 20 日（两人搬来同居后仍刚续缴了新一年包年费用），当前宽带状态为「个人家庭住宅·正常在网」。",
+      "ayouRight": "家庭宽带刚续包年，302就是她租的！",
+      "ownerRight": "跟我搬到一起之后，她还给 302 续了一整年宽带……那间屋里到底藏着什么？",
+      "thumbnail": "vc7defb5eba96/img/home/thumb_broadband.webp"
+    },
+    "folder": {
+      "t": "蓝色商务文件夹",
+      "type": "decoy",
+      "interaction": "openable",
+      "unlocks": [
+        "folder"
+      ],
+      "img": "vc7defb5eba96/img/home/zoom_folder_open.webp",
+      "key": "folder",
+      "title": "蓝色商务文件夹",
+      "closedImg": "vc7defb5eba96/img/home/zoom_folder_closed.webp",
+      "d": "文件夹里是林晚与「漫星文化传媒」签署的正式劳动合同及近期商业插画排期单，办公地点为漫星大厦 11 楼。属于她正常在职的公司文件，未提及任何校外房产。",
+      "wrong": "这是她跟漫星签的工作合同，她确实在那儿上班，我接送过她好几次。"
+    },
+    "paintbox": {
+      "t": "颜料工具箱",
+      "type": "decoy",
+      "interaction": "openable",
+      "unlocks": [
+        "paintbox"
+      ],
+      "img": "vc7defb5eba96/img/home/zoom_paintbox_open.webp",
+      "key": "paintbox",
+      "title": "颜料工具箱",
+      "closedImg": "vc7defb5eba96/img/home/zoom_paintbox_closed.webp",
+      "d": "工具箱里整齐码放着丙烯颜料管、木质调色盘、洗笔桶和几支猪鬃画笔。全是普通的手绘耗材，没有任何地址标签或消费单据。",
+      "wrong": "都是她平时画画用的丙烯颜料，家里不通气她才很少在这儿开盖。"
+    },
+    "namecard": {
+      "t": "印刷厂业务经理名片",
+      "type": "decoy",
+      "img": "vc7defb5eba96/img/home/zoom_namecard.webp",
+      "key": "namecard",
+      "title": "印刷厂业务经理名片",
+      "d": "名片正面印着「宏达彩色印刷厂 · 业务经理 赵建国」及手机号，背面用圆珠笔写着「周三前确认绘本打样色差、交印稿」。这是对接画册印刷的工厂业务员名片，属正常公务联系，不能证明她在外面另外租了房。",
+      "wrong": "赵经理我见过一回，是给她们出版社印画册的老师傅，纯工作联系。"
+    },
+    "picturebook": {
+      "t": "《小熊的阁楼》样书",
+      "type": "decoy",
+      "img": "vc7defb5eba96/img/home/zoom_picturebook.webp",
+      "key": "picturebook",
+      "title": "《小熊的阁楼》样书",
+      "d": "一本装帧温馨的低幼儿童绘本，内页夹着一张卡通贴纸；翻开版权页印着「插画作者：林晚 · 童趣出版社去年 6 月第 1 版，作者留存样书」。这是林晚本职出版的插画样书，贴纸是随书赠品，与画室是不是公司会议室无关。",
+      "wrong": "《小熊的阁楼》是她去年画的童书，出版时她还高兴地送了我一本呢。"
+    },
+    "receipt": {
+      "t": "共享静音舱小票",
+      "type": "decoy",
+      "img": "vc7defb5eba96/img/home/zoom_receipt.webp",
+      "key": "receipt",
+      "title": "共享静音舱小票",
+      "d": "漫星大厦一楼咖啡馆「单人共享静音会议舱」的计时小票，日期为上月 8 日（周二）14:00–16:00，背面林晚手写备注：「11楼电钻装修太吵，下楼开线上改稿会，找行政报销」。这只是公司装修时在楼下临时开两小时会的报销单，不是在外长租画室。",
+      "wrong": "上个月她们楼层装修，她去楼下静音舱开了两小时会，回来还跟我提过。"
+    },
+    "sketch_card": {
+      "t": "老城区钢笔速写卡",
+      "type": "decoy",
+      "img": "vc7defb5eba96/img/home/zoom_sketch_card.webp",
+      "key": "sketch_card",
+      "title": "老城区钢笔速写卡",
+      "d": "一张明信片大小的钢笔风景速写，画着老式红砖居民楼和梧桐树，右下角印着铅字「市美术馆 · 城市老街写生展临摹纪念卡（No.09）」及展览章。这只是美术馆公开发放的写生临摹卡，没有具体门牌，不能证明她在老小区租了房。",
+      "wrong": "这张是美术馆写生展发的临摹卡，上周末还是我陪她一起去逛展拿的。"
+    },
+    "main_drawer": {
+      "t": "木质主抽屉",
+      "type": "openable",
+      "unlocks": [
+        "contract"
+      ],
+      "img": "vc7defb5eba96/img/home/zoom_main_drawer_open.webp",
+      "key": "main_drawer",
+      "title": "木质主抽屉",
+      "closedImg": "vc7defb5eba96/img/home/zoom_main_drawer_closed.webp"
+    },
+    "sketchbook": {
+      "t": "牛皮纸速写本",
+      "type": "cover",
+      "unlocks": [
+        "power_bill"
+      ],
+      "img": "vc7defb5eba96/img/home/zoom_sketchbook.webp",
+      "key": "sketchbook",
+      "title": "牛皮纸速写本"
+    },
+    "colorcard": {
+      "t": "水彩风景色卡",
+      "type": "cover",
+      "unlocks": [
+        "broadband"
+      ],
+      "img": "vc7defb5eba96/img/home/zoom_colorcard.webp",
+      "key": "colorcard",
+      "title": "水彩风景色卡"
+    }
+  },
+  "reveals": {
+    "folder": {
+      "evidence": "folder",
+      "text": "打开蓝色商务文件夹"
+    },
+    "paintbox": {
+      "evidence": "paintbox",
+      "text": "打开颜料工具箱"
+    },
+    "main_drawer": {
+      "evidence": "contract",
+      "text": "拉开木质主抽屉"
+    },
+    "sketchbook": {
+      "evidence": "power_bill",
+      "text": "挪开牛皮纸速写本"
+    },
+    "colorcard": {
+      "evidence": "broadband",
+      "text": "挪开水彩风景色卡"
+    }
+  },
+  "claim": {
+    "speaker": "贺铭",
+    "text": "她说在外面没租房，画室借用公司会议室。",
+    "raw": "贺铭：「她说在外面没租房，画室借用公司会议室。」"
+  },
+  "evidence": [
+    "contract",
+    "power_bill",
+    "broadband"
+  ],
+  "imageAspect": "16:9",
+  "scriptVersion": "v1.3 冻结",
+  "owner": {
+    "name": "贺铭",
+    "faces": {
+      "calm": "vc7defb5eba96/img/chars/heming_calm.webp",
+      "worried": "vc7defb5eba96/img/chars/heming_worried.webp",
+      "shocked": "vc7defb5eba96/img/chars/heming_shocked.webp"
+    },
+    "rightByItem": {
+      "contract": "她自己签的个人住宅合同？好几年前就租下了……为什么骗我说是公司会议室？",
+      "power_bill": "上个月快两百度电，前几天刚交清……她一直自己在维持那个地方。",
+      "broadband": "跟我搬到一起之后，她还给 302 续了一整年宽带……那间屋里到底藏着什么？"
+    },
+    "open": ""
+  },
+  "ayou": {
+    "name": "阿柚",
+    "faces": {
+      "normal": "vc7defb5eba96/img/chars/ayou_normal.webp",
+      "frown": "vc7defb5eba96/img/chars/ayou_frown.webp",
+      "proud": "vc7defb5eba96/img/chars/ayou_proud.webp",
+      "surprised": "vc7defb5eba96/img/chars/ayou_surprised.webp"
+    },
+    "lines": {
+      "open": "公司会议室？搭档，翻翻单据就清楚。",
+      "stuck1": "要在外长租房子，总会留合同和账单。",
+      "stuck2": "主抽屉、速写本下、软木板都翻翻看。",
+      "wrong": [
+        "啧，正常画画办公的东西，锤不动。",
+        "别急着塞袋子，这件跟租房没关系。"
+      ],
+      "win": "齐活！302从头到尾就是她自己租的。",
+      "rightByItem": {
+        "contract": "抓到了！个人租房合同，哪是会议室？",
+        "power_bill": "302电费绑她卡代扣，上月还在交。",
+        "broadband": "家庭宽带刚续包年，302就是她租的！"
+      }
+    },
+    "expressions": {
+      "open": "normal",
+      "stuck1": "normal",
+      "stuck2": "normal",
+      "wrong": [
+        "frown",
+        "frown"
+      ],
+      "right": [
+        "proud",
+        "proud",
+        "surprised"
+      ],
+      "win": "proud"
+    }
+  },
+  "settings": {
+    "bags": 4,
+    "refill": 2,
+    "adMs": 3000,
+    "sweepRightMs": 1200,
+    "sweepReturnMs": 600,
+    "stuckMs": [
+      15000,
+      30000
+    ],
+    "speechMs": 2500,
+    "stars": [
+      [
+        180,
+        0
+      ],
+      [
+        360,
+        1
+      ]
+    ],
+    "sweep": false,
+    "gestureHint": true
+  },
+  "reactionBinding": "item",
+  "intro": "贺铭：「她说在外面没租房，画室借用公司会议室。」",
+  "successText": "齐活！302从头到尾就是她自己租的。",
+  "status": "complete",
+  "reaction": {
+    "name": "贺铭",
+    "faces": {
+      "calm": "vc7defb5eba96/img/chars/heming_calm.webp",
+      "worried": "vc7defb5eba96/img/chars/heming_worried.webp",
+      "shocked": "vc7defb5eba96/img/chars/heming_shocked.webp"
+    },
+    "rightByItem": {
+      "contract": "她自己签的个人住宅合同？好几年前就租下了……为什么骗我说是公司会议室？",
+      "power_bill": "上个月快两百度电，前几天刚交清……她一直自己在维持那个地方。",
+      "broadband": "跟我搬到一起之后，她还给 302 续了一整年宽带……那间屋里到底藏着什么？"
+    },
+    "open": ""
+  },
+  "tutorial": [],
+  "failureText": "证物袋用完了。",
+  "scriptSha256": "f693bc26b775ceb203d1137ef2492f0c33f474f484204e20ce0ab923246ab3b3"
+}

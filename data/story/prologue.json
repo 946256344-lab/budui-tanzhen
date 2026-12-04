@@ -1,0 +1,171 @@
+{
+  "id": "prologue",
+  "title": "序章 · 侦探社",
+  "panels": [
+    {
+      "image": "vc7defb5eba96/img/comic/prologue_01.webp",
+      "bubbles": [
+        {
+          "speaker": "贺铭",
+          "text": "打扰了，请问现在还接委托吗？",
+          "position": {
+            "x": 8,
+            "y": 5,
+            "width": 84
+          },
+          "tail": "right"
+        }
+      ]
+    },
+    {
+      "image": "vc7defb5eba96/img/comic/prologue_02.webp",
+      "bubbles": [
+        {
+          "speaker": "贺铭",
+          "text": "我在公司当部门经理，忙得很。",
+          "position": {
+            "x": 8,
+            "y": 5,
+            "width": 84
+          },
+          "tail": "right"
+        },
+        {
+          "speaker": "阿柚",
+          "text": "先喝口水慢慢说，搭档在听着呢。",
+          "position": {
+            "x": 8,
+            "y": 19,
+            "width": 84
+          },
+          "tail": "left"
+        }
+      ]
+    },
+    {
+      "image": "vc7defb5eba96/img/comic/prologue_03.webp",
+      "bubbles": [
+        {
+          "speaker": "贺铭",
+          "text": "她叫林晚，插画师，我们认识半年。",
+          "position": {
+            "x": 8,
+            "y": 5,
+            "width": 60
+          },
+          "tail": "right"
+        },
+        {
+          "speaker": "贺铭",
+          "text": "我们刚搬到一起，准备订婚了。",
+          "position": {
+            "x": 8,
+            "y": 19,
+            "width": 60
+          },
+          "tail": "right"
+        }
+      ]
+    },
+    {
+      "image": "vc7defb5eba96/img/comic/prologue_04_v2.webp",
+      "bubbles": [
+        {
+          "speaker": "贺铭",
+          "text": "可她每周三都说加班，半夜才回。",
+          "position": {
+            "x": 8,
+            "y": 5,
+            "width": 84
+          },
+          "tail": "right"
+        },
+        {
+          "speaker": "贺铭",
+          "text": "每次问起她就躲闪，我怕她遇上难处。",
+          "position": {
+            "x": 8,
+            "y": 19,
+            "width": 84
+          },
+          "tail": "right"
+        }
+      ]
+    },
+    {
+      "image": "vc7defb5eba96/img/comic/prologue_05.webp",
+      "bubbles": [
+        {
+          "speaker": "贺铭",
+          "text": "今天就是周三，她刚又说在公司赶图。",
+          "position": {
+            "x": 8,
+            "y": 5,
+            "width": 84
+          },
+          "tail": "right"
+        },
+        {
+          "speaker": "阿柚",
+          "text": "嘴会编，日子的痕迹不会。",
+          "position": {
+            "x": 8,
+            "y": 19,
+            "width": 84
+          },
+          "tail": "left"
+        }
+      ]
+    },
+    {
+      "image": "vc7defb5eba96/img/comic/prologue_06.webp",
+      "bubbles": [
+        {
+          "speaker": "阿柚",
+          "text": "趁她不在家，带我们去看看？",
+          "position": {
+            "x": 8,
+            "y": 5,
+            "width": 84
+          },
+          "tail": "left"
+        },
+        {
+          "speaker": "贺铭",
+          "text": "好，别弄乱她东西，我只想求个安心。",
+          "position": {
+            "x": 8,
+            "y": 19,
+            "width": 84
+          },
+          "tail": "right"
+        }
+      ]
+    },
+    {
+      "image": "vc7defb5eba96/img/comic/prologue_07.webp",
+      "bubbles": [
+        {
+          "speaker": "贺铭",
+          "text": "请进吧，这就是我们刚搬的新家。",
+          "position": {
+            "x": 8,
+            "y": 5,
+            "width": 84
+          },
+          "tail": "right"
+        },
+        {
+          "speaker": "阿柚",
+          "text": "搭档，先看看她真在公司加班吗。",
+          "position": {
+            "x": 8,
+            "y": 19,
+            "width": 84
+          },
+          "tail": "left"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "after_L1",
+  "title": "新的线索",
+  "background": "vc7defb5eba96/img/home/L2_A.webp",
+  "lines": [
+    {
+      "speaker": "贺铭",
+      "text": "梧桐里 3 栋 302……她从来没跟我提过这个地方。",
+      "portrait": "vc7defb5eba96/img/chars/heming_shocked.webp"
+    },
+    {
+      "speaker": "阿柚",
+      "text": "能录指纹，说明她常去。家里有她单独放文件的地方吗？",
+      "portrait": "vc7defb5eba96/img/chars/ayou_normal.webp"
+    },
+    {
+      "speaker": "贺铭",
+      "text": "书房隔断里有她的工作台……之前她说油画味大，画室就借用公司会议室。",
+      "portrait": "vc7defb5eba96/img/chars/heming_shocked.webp"
+    },
+    {
+      "speaker": "阿柚",
+      "text": "搭档，走，去她工作台看看那间『公司会议室』。",
+      "portrait": "vc7defb5eba96/img/chars/ayou_normal.webp"
+    }
+  ]
+}

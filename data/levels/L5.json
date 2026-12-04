@@ -1,0 +1,586 @@
+{
+  "id": "L5",
+  "title": "第5关 · 302",
+  "intro": "下个周三下午。阿柚扮成燃气检查员，周姨给开了门。\n屋里没人。\n\n这关要证明：孩子就住在这。",
+  "background": "vc7defb5eba96/img/L5/room_closed_v36.webp",
+  "hotspots": {
+    "size": [
+      1920,
+      1080
+    ],
+    "A": {
+      "picturebook": [
+        1138,
+        628,
+        123,
+        26
+      ],
+      "slippers": [
+        250,
+        602,
+        137,
+        78
+      ],
+      "stool": [
+        1307,
+        524,
+        63,
+        98
+      ],
+      "minibag": [
+        960,
+        739,
+        127,
+        247
+      ],
+      "boxes": [
+        1128,
+        314,
+        141,
+        148
+      ],
+      "pillow": [
+        1185,
+        517,
+        103,
+        66
+      ],
+      "bath_door": [
+        998,
+        128,
+        121,
+        421
+      ],
+      "fridge": [
+        551,
+        216,
+        152,
+        344
+      ],
+      "height_marks": [
+        1151,
+        317,
+        113,
+        64
+      ],
+      "toothbrushes": [
+        1010,
+        256,
+        64,
+        53
+      ],
+      "nametag": [
+        1207,
+        534,
+        79,
+        36
+      ],
+      "duck": [
+        1439,
+        531,
+        25,
+        32
+      ],
+      "drawings": [
+        1284,
+        316,
+        103,
+        69
+      ],
+      "storage_cabinet": [
+        416,
+        551,
+        60,
+        97
+      ],
+      "painting": [
+        1419,
+        605,
+        222,
+        235
+      ],
+      "kid_table": [
+        1161,
+        703,
+        157,
+        66
+      ],
+      "kid_bed": [
+        1377,
+        436,
+        153,
+        277
+      ],
+      "boots": [
+        271,
+        715,
+        105,
+        71
+      ],
+      "kettle": [
+        727,
+        326,
+        51,
+        51
+      ]
+    },
+    "B": {
+      "picturebook": [
+        1138,
+        628,
+        123,
+        26
+      ],
+      "slippers": [
+        250,
+        602,
+        137,
+        78
+      ],
+      "stool": [
+        1307,
+        524,
+        63,
+        98
+      ],
+      "minibag": [
+        960,
+        739,
+        127,
+        247
+      ],
+      "boxes": [
+        419,
+        628,
+        261,
+        164
+      ],
+      "pillow": [
+        1190,
+        499,
+        101,
+        80
+      ],
+      "bath_door": [
+        1080,
+        118,
+        55,
+        430
+      ],
+      "fridge": [
+        551,
+        216,
+        152,
+        344
+      ],
+      "height_marks": [
+        1151,
+        317,
+        113,
+        64
+      ],
+      "toothbrushes": [
+        1010,
+        256,
+        64,
+        53
+      ],
+      "nametag": [
+        1207,
+        534,
+        79,
+        36
+      ],
+      "duck": [
+        1439,
+        531,
+        25,
+        32
+      ],
+      "drawings": [
+        1284,
+        316,
+        103,
+        69
+      ],
+      "storage_cabinet": [
+        416,
+        551,
+        60,
+        97
+      ],
+      "painting": [
+        1419,
+        605,
+        222,
+        235
+      ],
+      "kid_table": [
+        1161,
+        703,
+        157,
+        66
+      ],
+      "kid_bed": [
+        1377,
+        436,
+        153,
+        277
+      ],
+      "boots": [
+        271,
+        715,
+        105,
+        71
+      ],
+      "kettle": [
+        727,
+        326,
+        51,
+        51
+      ]
+    }
+  },
+  "layers": {
+    "size": [
+      1920,
+      1080
+    ],
+    "items": {
+      "boxes": {
+        "x": 229,
+        "y": 279,
+        "w": 1096,
+        "h": 695,
+        "src": "vc7defb5eba96/img/L5/layer_boxes_v36.webp",
+        "evidence": "height_marks"
+      },
+      "pillow": {
+        "x": 229,
+        "y": 476,
+        "w": 1102,
+        "h": 225,
+        "src": "vc7defb5eba96/img/L5/layer_pillow_v36.webp",
+        "evidence": "nametag"
+      },
+      "bath_door": {
+        "x": 229,
+        "y": 105,
+        "w": 938,
+        "h": 596,
+        "src": "vc7defb5eba96/img/L5/layer_bath_door_v36.webp",
+        "evidence": "toothbrushes"
+      },
+      "fridge": {
+        "x": 229,
+        "y": 180,
+        "w": 518,
+        "h": 521,
+        "src": "vc7defb5eba96/img/L5/layer_fridge_v36.webp",
+        "evidence": "fridge"
+      }
+    }
+  },
+  "items": {
+    "minibag": {
+      "t": "卡通小帆布包",
+      "img": "vc7defb5eba96/img/L5/zoom_minibag_v35.webp",
+      "type": "decoy",
+      "d": "卡通图案的小帆布包。拉开一角：里面是摄影器材的泡棉内胆和镜头槽。",
+      "wrong": "那是她装相机的包，小归小，可不是书包。"
+    },
+    "stool": {
+      "t": "窗边的小矮凳",
+      "img": "vc7defb5eba96/img/L5/zoom_stool.webp",
+      "type": "decoy",
+      "d": "小矮凳，凳面有一圈圆形水印，边上沾着干土，大小正好对得上旁边的花盆。",
+      "wrong": "那是放花盆的，你看那水印。"
+    },
+    "slippers": {
+      "t": "未拆封的小拖鞋",
+      "img": "vc7defb5eba96/img/L5/zoom_slippers.webp",
+      "type": "decoy",
+      "d": "一双小号拖鞋，还装在透明袋里，封口完好，袋子上印着「客用 一次性」。",
+      "wrong": "客人来备的，还没拆呢，你看清楚。"
+    },
+    "picturebook": {
+      "t": "少儿绘本",
+      "img": "vc7defb5eba96/img/L5/zoom_picturebook.webp",
+      "type": "decoy",
+      "d": "童趣封面。翻开扉页，印着「审稿样书」，审稿栏里写满了构图和配色的修改意见。",
+      "wrong": "那是她画画用的书，跟孩子有啥关系？"
+    },
+    "height_marks": {
+      "t": "门框边的身高线",
+      "img": "vc7defb5eba96/img/L5/zoom_height_marks.webp",
+      "type": "evidence",
+      "d": "门框边三道铅笔主线：「3岁 2022.6」「4岁 2023.6」「5岁 2024.6」。主线之间，每个月都有一道细刻度，旁边的日期全是星期三。最上面红蜡笔写着「朵朵」。",
+      "slotLabel": "身高线",
+      "thumbnailCrop": [
+        70,
+        425,
+        700,
+        405
+      ],
+      "thumbnail": "vc7defb5eba96/img/L5/thumb_height_marks.webp"
+    },
+    "toothbrushes": {
+      "t": "固定在墙上的牙刷架",
+      "img": "vc7defb5eba96/img/L5/zoom_toothbrushes.webp",
+      "type": "evidence",
+      "d": "墙上用螺丝钉着一个双孔牙刷架。一支大人的蓝牙刷；一支儿童粉色小牙刷，刷毛已经用得往外翻了。",
+      "slotLabel": "牙刷",
+      "thumbnailCrop": [
+        145,
+        200,
+        570,
+        770
+      ],
+      "thumbnail": "vc7defb5eba96/img/L5/thumb_toothbrushes.webp"
+    },
+    "nametag": {
+      "t": "矮柜上的小木牌",
+      "img": "vc7defb5eba96/img/L5/zoom_nametag.webp",
+      "type": "evidence",
+      "d": "矮柜格子上粘着一块木牌，红蜡笔写着「朵朵」。四角的胶带已经发黄，木牌周围的柜面晒出了一圈印子。",
+      "slotLabel": "木牌",
+      "thumbnailCrop": [
+        80,
+        485,
+        745,
+        315
+      ],
+      "thumbnail": "vc7defb5eba96/img/L5/thumb_nametag.webp"
+    },
+    "fridge": {
+      "t": "冰箱",
+      "img": "vc7defb5eba96/img/L5/zoom_fridge_open.webp",
+      "type": "decoy",
+      "d": "三瓶矿泉水，一盒鸡蛋，盘子里半个西瓜，切面还新鲜。",
+      "wrong": "冰箱里就水和鸡蛋，你看出啥了？",
+      "interaction": "openable",
+      "unlocks": [
+        "fridge"
+      ]
+    },
+    "storage_cabinet": {
+      "type": "plain",
+      "d": "一柜子杂物。",
+      "wrong": "一柜子杂物，翻它干啥。"
+    },
+    "painting": {
+      "t": "画架上的画",
+      "img": "vc7defb5eba96/img/L5/zoom_painting.webp",
+      "type": "decoy",
+      "d": "一个撑伞男人的背影。右下角有一行铅笔小字：「出版社插图·第12页」。",
+      "wrong": "那是她画给出版社的，跟孩子有啥关系。"
+    },
+    "kid_table": {
+      "type": "plain",
+      "d": "一把蜡笔，几张白纸。"
+    },
+    "kettle": {
+      "type": "plain",
+      "d": "电水壶，还温着。"
+    },
+    "boots": {
+      "type": "plain",
+      "d": "大人的绿雨靴，沾着泥。"
+    },
+    "duck": {
+      "t": "小床上的小黄鸭",
+      "img": "vc7defb5eba96/img/L5/zoom_duck.webp",
+      "type": "decoy",
+      "d": "一只橡胶小黄鸭，有点旧，鸭嘴掉了漆。",
+      "wrong": "一个玩具鸭子能说明啥？亲戚家孩子来玩落下的呗。"
+    },
+    "drawings": {
+      "t": "墙上的蜡笔画",
+      "img": "vc7defb5eba96/img/L5/zoom_drawings.webp",
+      "type": "decoy",
+      "d": "两张蜡笔画，一张小花，一张小猫。没写名字，也没写日期。",
+      "wrong": "小孩来玩画两张画，贴墙上图个好看，咋了？"
+    },
+    "boxes": {
+      "type": "cover",
+      "t": "挪开纸箱",
+      "unlocks": [
+        "height_marks"
+      ]
+    },
+    "pillow": {
+      "type": "cover",
+      "t": "掀开小毯子",
+      "unlocks": [
+        "nametag"
+      ]
+    },
+    "bath_door": {
+      "type": "openable",
+      "t": "推开门",
+      "unlocks": [
+        "toothbrushes"
+      ]
+    }
+  },
+  "reveals": {
+    "boxes": {
+      "evidence": "height_marks",
+      "text": "挪开纸箱"
+    },
+    "pillow": {
+      "evidence": "nametag",
+      "text": "掀开小毯子"
+    },
+    "bath_door": {
+      "evidence": "toothbrushes",
+      "text": "推开门"
+    },
+    "fridge": {
+      "evidence": "fridge",
+      "text": ""
+    }
+  },
+  "claim": {
+    "speaker": "周姨",
+    "text": "孩子是她亲戚的，偶尔来。"
+  },
+  "owner": {
+    "name": "周姨",
+    "faces": {
+      "calm": "vc7defb5eba96/img/L5/zhouyi_calm.webp",
+      "sweat": "vc7defb5eba96/img/L5/zhouyi_sweat.webp",
+      "silent": "vc7defb5eba96/img/L5/zhouyi_silent.webp"
+    },
+    "open": "我早说了，人家亲戚的孩子。",
+    "right": [
+      "……那、那能说明啥？",
+      "（擦了擦汗）她就是心软，常帮人带孩子……",
+      "（不吭声了。）"
+    ],
+    "wrong": "这跟孩子长住有什么关系？"
+  },
+  "ayou": {
+    "name": "阿柚",
+    "faces": {
+      "normal": "vc7defb5eba96/img/L5/ayou_normal.webp",
+      "frown": "vc7defb5eba96/img/L5/ayou_frown.webp",
+      "proud": "vc7defb5eba96/img/L5/ayou_proud.webp",
+      "surprised": "vc7defb5eba96/img/L5/ayou_surprised.webp"
+    },
+    "lines": {
+      "open": "『偶尔来』？嘴会编，日子的痕迹不会。",
+      "stuck1": "想想小孩每天洗漱、睡觉必用的地方。",
+      "stuck2": "连住几年，家里总有记录长高的痕迹。",
+      "wrong": [
+        "啧，这件锤不死『长住』。",
+        "别白费袋子，挑『串门绝不会留』的指。"
+      ],
+      "right": [
+        "抓到一个！谁家亲戚串门留这个？",
+        "两件了，周姨眼神飘了，再补一锤！",
+        "三证齐全，『偶尔来』彻底圆不住了！"
+      ],
+      "win": "搞定！趁她转身，把屋里和冰箱拍下来。"
+    },
+    "expressions": {
+      "open": "normal",
+      "stuck1": "normal",
+      "stuck2": "normal",
+      "wrong": [
+        "frown",
+        "frown"
+      ],
+      "right": [
+        "proud",
+        "proud",
+        "surprised"
+      ],
+      "win": "proud"
+    }
+  },
+  "settings": {
+    "bags": 4,
+    "refill": 2,
+    "adMs": 3000,
+    "sweepRightMs": 1200,
+    "sweepReturnMs": 600,
+    "stuckMs": [
+      15000,
+      35000
+    ],
+    "speechMs": 2500,
+    "stars": [
+      [
+        180,
+        0
+      ],
+      [
+        360,
+        1
+      ]
+    ],
+    "sweep": true,
+    "gestureHint": true
+  },
+  "successText": "身高线、两支牙刷、矮柜上的「朵朵」木牌——\n孩子不是「偶尔来」，她就住在这。\n\n周姨转身去接电话。阿柚举起手机，咔嚓几张：整间屋，还有冰箱里面。\n\n阿柚：「拍下来了。晚上再来一趟，看看有什么不一样。」",
+  "tutorial": [
+    {
+      "target": "scene",
+      "text": "左右拖动，看看整间屋。",
+      "wait": "swipe"
+    },
+    {
+      "target": "item:painting",
+      "text": "点开画架，先仔细看看。",
+      "wait": "open_card:painting"
+    },
+    {
+      "target": "ui:identify",
+      "text": "试着指认。教程这次不会扣袋。",
+      "wait": "wrong_identify",
+      "freeIdentify": true
+    },
+    {
+      "target": "item:painting",
+      "text": "指认需要证据。再打开画架。",
+      "wait": "tap_item:painting"
+    },
+    {
+      "target": "ui:putdown",
+      "text": "没有把握就放下，查看不扣袋。",
+      "wait": "press_putdown"
+    },
+    {
+      "target": "item:boxes",
+      "text": "挪开纸箱，找出它遮住的痕迹。",
+      "wait": "reveal:boxes"
+    },
+    {
+      "target": "item:height_marks",
+      "text": "打开身高线的特写。",
+      "wait": "open_card:height_marks"
+    },
+    {
+      "target": "ui:identify",
+      "text": "连续多年的刻度，是长住的证据。",
+      "wait": "press_identify"
+    },
+    {
+      "target": "ui:bags",
+      "text": "证物袋初始 4 个。点这里继续。",
+      "wait": "any_tap"
+    },
+    {
+      "target": "ui:hint",
+      "text": "放大镜先圈范围，再揭开遮挡。点这里记住。",
+      "wait": "any_tap"
+    },
+    {
+      "target": "scene",
+      "text": "教程结束，剩下的证据交给你。",
+      "wait": "auto",
+      "duration": 1200
+    }
+  ]
+}

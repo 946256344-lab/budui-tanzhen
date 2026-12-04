@@ -1,0 +1,27 @@
+{
+  "id": "after_L2",
+  "title": "新的线索",
+  "background": "vc7defb5eba96/img/comic/ending_01_v2.webp",
+  "lines": [
+    {
+      "speaker": "阿柚",
+      "text": "合同宽带在她名下，电费也绑她卡扣，302 是她自己长租的房。",
+      "portrait": "vc7defb5eba96/img/chars/ayou_normal.webp"
+    },
+    {
+      "speaker": "贺铭",
+      "text": "为什么在外面租套房还要瞒着我……（手机突然震动）是林晚，她说忙完了正往家赶！",
+      "portrait": "vc7defb5eba96/img/chars/heming_shocked.webp"
+    },
+    {
+      "speaker": "阿柚",
+      "text": "她快到家了，今晚再赶去梧桐里肯定撞上，我们先撤。",
+      "portrait": "vc7defb5eba96/img/chars/ayou_normal.webp"
+    },
+    {
+      "speaker": "贺铭",
+      "text": "好……地址我记下了，今晚我先装作不知道，别惊动她。",
+      "portrait": "vc7defb5eba96/img/chars/heming_shocked.webp"
+    }
+  ]
+}

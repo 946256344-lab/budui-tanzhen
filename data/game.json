@@ -1,0 +1,28 @@
+[
+  {
+    "type": "comic",
+    "id": "prologue"
+  },
+  {
+    "type": "level",
+    "id": "L1",
+    "tutorial": true
+  },
+  {
+    "type": "interlude",
+    "id": "after_L1"
+  },
+  {
+    "type": "level",
+    "id": "L2",
+    "tutorial": false
+  },
+  {
+    "type": "interlude",
+    "id": "after_L2"
+  },
+  {
+    "type": "ending",
+    "id": "demo_end"
+  }
+]

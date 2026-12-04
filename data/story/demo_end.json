@@ -1,0 +1,83 @@
+{
+  "id": "demo_end",
+  "title": "下周三",
+  "background": "vc7defb5eba96/img/comic/ending_01_v2.webp",
+  "lines": [
+    {
+      "panel": 1,
+      "speaker": "阿柚",
+      "text": "地址发给贺铭了。同居了还在老小区悄悄养套房，每周三准时过去反锁门……",
+      "x%": 7,
+      "y%": 4,
+      "tail": "left",
+      "image": "vc7defb5eba96/img/comic/ending_01_v2.webp",
+      "position": {
+        "x": 7,
+        "y": 4,
+        "width": 84
+      },
+      "portrait": "vc7defb5eba96/img/chars/ayou_normal.webp"
+    },
+    {
+      "panel": 1,
+      "speaker": "阿柚",
+      "text": "搭档，下周三白天，咱俩先去这间 302 摸摸底。",
+      "x%": 7,
+      "y%": 17,
+      "tail": "left",
+      "image": "vc7defb5eba96/img/comic/ending_01_v2.webp",
+      "position": {
+        "x": 7,
+        "y": 4,
+        "width": 84
+      },
+      "portrait": "vc7defb5eba96/img/chars/ayou_normal.webp"
+    },
+    {
+      "panel": 2,
+      "speaker": "林晚",
+      "text": "贺铭？我赶完图回来啦，外头起风还挺冷的。",
+      "x%": 7,
+      "y%": 4,
+      "tail": "left",
+      "image": "vc7defb5eba96/img/comic/ending_02.webp",
+      "position": {
+        "x": 7,
+        "y": 4,
+        "width": 84
+      },
+      "portrait": "vc7defb5eba96/img/chars/linwan_calm.webp"
+    },
+    {
+      "panel": 2,
+      "speaker": "贺铭",
+      "text": "辛苦了，我去给你热杯牛奶。",
+      "x%": 7,
+      "y%": 17,
+      "tail": "right",
+      "image": "vc7defb5eba96/img/comic/ending_02.webp",
+      "position": {
+        "x": 7,
+        "y": 4,
+        "width": 84
+      },
+      "portrait": "vc7defb5eba96/img/chars/heming_worried.webp"
+    },
+    {
+      "panel": 2,
+      "speaker": "林晚",
+      "text": "好呀——对了，下周三我们组还得封闭赶稿，我可能又要晚点回。",
+      "x%": 7,
+      "y%": 30,
+      "tail": "left",
+      "image": "vc7defb5eba96/img/comic/ending_02.webp",
+      "position": {
+        "x": 7,
+        "y": 4,
+        "width": 84
+      },
+      "portrait": "vc7defb5eba96/img/chars/linwan_calm.webp"
+    }
+  ],
+  "card": "下周三，梧桐里 3 栋 302——第 3 关 敬请期待"
+}
